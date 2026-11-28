@@ -13,6 +13,34 @@ export type ArticleSource = {
 const accessed = "2026-10-07";
 
 export const articleSources = {
+  euCompositeSafeguardAnnouncement: {
+    id: "eu-composites-safeguard-announcement-2026",
+    organization: "Europese Commissie, DG Handel en Economische Veiligheid",
+    title: "Europese Commissie start onderzoek naar de invoer van bepaalde composietgrondstoffen",
+    url: "https://policy.trade.ec.europa.eu/news/commission-initiates-safeguard-investigation-imports-certain-composites-2026-11-23_en",
+    date: "2026-11-23",
+    dateKind: "published",
+    datePrecision: "day",
+    accessed: "2026-11-25",
+    note: {
+      en: "Confirms initiation and outlines the material groups. It does not establish the outcome or the effects on a specific purchase.",
+      nl: "Bevestigt de start en beschrijft de materiaalcategorieën. De aankondiging bevat geen uitkomst of gevolgen voor een specifieke inkooppositie.",
+    },
+  },
+  euCompositeSafeguardNotice: {
+    id: "eu-composites-safeguard-notice-2026",
+    organization: "Publicatieblad van de Europese Unie",
+    title: "Officiële bekendmaking van de start van het onderzoek (C/2026/6060)",
+    url: "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:52026XC06060",
+    date: "2026-11-23",
+    dateKind: "published",
+    datePrecision: "day",
+    accessed: "2026-11-25",
+    note: {
+      en: "Specifies the products under investigation and the associated commodity codes. It does not document the classification or origin of an individual shipment.",
+      nl: "Specificeert de producten in het onderzoek en vermeldt goederencodes. De indeling of oorsprong van een afzonderlijke zending moet apart worden vastgesteld.",
+    },
+  },
   scipEthics: {
     id: "scip-ethics",
     organization: "Strategic Consortium of Intelligence Professionals (SCIP)",
@@ -444,6 +472,87 @@ export const articleSources = {
     note: {
       en: "Primary NIST research publication on persistent identifiers and traceability across design, manufacturing and inspection data. Its design-to-manufacturing use case is technical context, not validation of the simplified work-order trial described here.",
       nl: "Primaire NIST-onderzoekspublicatie over blijvende identificatie en herleidbaarheid tussen ontwerp-, productie- en inspectiegegevens. De use case voor ontwerpvrijgave is technische context, geen validatie van de vereenvoudigde werkbonproef in dit artikel.",
+    },
+  },
+  formnext2026ProcessChain: {
+    id: "formnext-2026-process-chain",
+    organization: "Mesago Messe Frankfurt GmbH · Formnext",
+    title: "Formnext 2026 Started: AM Innovations Pave the Way for Broader Industrial Adoption and Expanding Applications",
+    url: "https://formnext.mesago.com/frankfurt/en/about-us/press/press-releases/formnext-press-releases/formnext2026-started.html",
+    date: "2026-11-17",
+    dateKind: "published",
+    datePrecision: "day",
+    accessed: "2026-11-20",
+    note: {
+      en: "Official organiser announcement describing the Formnext process-chain coverage and its 2026 post-processing showcase and tours. It establishes event context, not the capacity, yield, lead time or quality performance of an individual supplier.",
+      nl: "Officieel bericht van de organisator over de procesketen op Formnext en de post-processing-showcase en rondleidingen in 2026. Het geeft beurscontext, geen bewijs voor capaciteit, opbrengst, doorlooptijd of kwaliteit van een afzonderlijke leverancier.",
+    },
+  },
+  iso52901PurchasedAmParts: {
+    id: "iso-astm-52901-purchased-am-parts",
+    organization: "International Organization for Standardization (ISO)",
+    title: "ISO/ASTM 52901:2017 — Requirements for purchased AM parts",
+    url: "https://www.iso.org/standard/67288.html",
+    date: "2017-08",
+    dateKind: "published",
+    datePrecision: "month",
+    accessed: "2026-11-20",
+    note: {
+      en: "Official ISO catalogue page. Its public abstract identifies order, part-definition, feedstock, final-characteristic, inspection and acceptance information to exchange when purchasing AM parts. It does not qualify a supplier or prove delivery performance.",
+      nl: "Officiële ISO-cataloguspagina. De openbare samenvatting noemt order-, productdefinitie-, materiaal-, eindkenmerk-, inspectie- en acceptatiegegevens voor de inkoop van AM-onderdelen. Zij kwalificeert geen leverancier en bewijst geen leverprestatie.",
+    },
+  },
+  iso52920AmProductionSites: {
+    id: "iso-astm-52920-production-sites",
+    organization: "International Organization for Standardization (ISO)",
+    title: "ISO/ASTM 52920:2023 — Requirements for industrial additive manufacturing processes and production sites",
+    url: "https://www.iso.org/standard/76911.html",
+    date: "2023-06",
+    dateKind: "published",
+    datePrecision: "month",
+    accessed: "2026-11-20",
+    note: {
+      en: "Official ISO catalogue page. Its public abstract describes AM process criteria, production-site activities and quality-assurance measures. It does not establish that an unnamed supplier is certified, has reserved capacity or can deliver a specific batch.",
+      nl: "Officiële ISO-cataloguspagina. De openbare samenvatting beschrijft criteria voor AM-processen, activiteiten op productielocaties en kwaliteitsborging. Zij bewijst niet dat een niet-genoemde leverancier gecertificeerd is, capaciteit heeft gereserveerd of een specifieke serie kan leveren.",
+    },
+  },
+  schneiderSpsIndustrialIntelligence2026: {
+    id: "schneider-sps-industrial-intelligence-2026",
+    organization: "Schneider Electric",
+    title: "Schneider Electric turns Industrial Intelligence into action at SPS 2026",
+    url: "https://www.globenewswire.com/news-release/2026/11/22/3407944/0/en/schneider-electric-turns-industrial-intelligence-into-action-at-sps-2026.html",
+    date: "2026-11-22",
+    dateKind: "published",
+    datePrecision: "day",
+    accessed: "2026-11-23",
+    note: {
+      en: "Schneider Electric company announcement distributed by GlobeNewswire. It supports attribution of the announced SPS demonstrations and product claims; it is not independent evidence of customer results or suitability for the fictional intake trial.",
+      nl: "Bedrijfsbericht van Schneider Electric, verspreid via GlobeNewswire. Het ondersteunt de toeschrijving van de aangekondigde SPS-demonstraties en productclaims; het is geen onafhankelijk bewijs van klantresultaten of geschiktheid voor de fictieve intakeproef.",
+    },
+  },
+  fmeVibeCodingManufacturing2026: {
+    id: "fme-vibe-coding-manufacturing-2026",
+    organization: "FME",
+    title: "Vibe Coding in de maakindustrie — Van idee naar werkende applicatie",
+    url: "https://www.fme.nl/agenda/vibe-coding-de-maakindustrie-van-idee-naar-werkende-applicatie",
+    accessed: "2026-11-23",
+    note: {
+      en: "Official FME programme for a manufacturing workshop series in the eastern Netherlands. It describes a prototype, colleague testing and review of reliability, control and governance; it does not report measured results for the fictional case.",
+      nl: "Officieel FME-programma voor een workshopreeks in de maakindustrie in Oost-Nederland. Het beschrijft een prototype, testen door een collega en beoordeling van betrouwbaarheid, controle en beheer; het rapporteert geen gemeten resultaat voor de fictieve case.",
+    },
+  },
+  nistGenerativeAiProfile: {
+    id: "nist-generative-ai-profile",
+    organization: "National Institute of Standards and Technology (NIST)",
+    title: "Artificial Intelligence Risk Management Framework: Generative Artificial Intelligence Profile",
+    url: "https://www.nist.gov/publications/artificial-intelligence-risk-management-framework-generative-artificial-intelligence",
+    date: "2024-07-26",
+    dateKind: "published",
+    datePrecision: "day",
+    accessed: "2026-11-23",
+    note: {
+      en: "Official voluntary NIST profile describing generative-AI risks including confabulation, information integrity and human over-reliance. It is cross-sector guidance, not certification or validation of the fictional trial.",
+      nl: "Officieel vrijwillig NIST-profiel over risico's van generatieve AI, waaronder confabulatie, informatie-integriteit en overmatig menselijk vertrouwen. Het is sectoroverstijgende richtlijn, geen certificering of validatie van de fictieve proef.",
     },
   },
 } satisfies Record<string, ArticleSource>;

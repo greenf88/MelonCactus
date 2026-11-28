@@ -51,7 +51,7 @@ const en: readonly Topic[] = [
     method: "We define the capability and geography in scope, then compare official company material with public tenders, relevant registers, technical documentation and independently published project information. Where names or roles are ambiguous, the report states the ambiguity rather than inferring a relationship.",
     evidenceLimit: "A listed customer does not prove the current scope of supply; a facility image does not prove available capacity; absence of a public record is not proof that a capability does not exist. Direct supplier questionnaires, site visits and contractual checks remain separate steps.",
     application: "A focused intelligence assessment can address one supplier question. A technical and competitive assessment is appropriate when processes, facilities or several relationships need deeper comparison.",
-    articlePaths: ["/insights/laser-cutting-supplier-independence-check", "/insights/what-is-industrial-competitive-intelligence", "/insights/factory-opening-versus-full-production-infineon", "/insights/battery-factory-from-pilot-to-commercial-scale"],
+    articlePaths: ["/insights/metal-am-supplier-whole-batch-evidence", "/insights/laser-cutting-supplier-independence-check", "/insights/what-is-industrial-competitive-intelligence", "/insights/factory-opening-versus-full-production-infineon", "/insights/battery-factory-from-pilot-to-commercial-scale"],
     servicePaths: ["/services/focused-intelligence-assessment", "/services/technical-competitive-intelligence"], examplePath: "/example-case/fourth-pillar",
   },
   {
@@ -102,7 +102,7 @@ const nl: readonly Topic[] = [
     method: "Wij begrenzen de benodigde capaciteit en regio, en vergelijken officieel bedrijfsmateriaal met openbare aanbestedingen, relevante registers, technische documentatie en onafhankelijk gepubliceerd projectmateriaal. Wanneer namen of rollen onduidelijk zijn, vermelden wij dat in plaats van een relatie te veronderstellen.",
     evidenceLimit: "Een genoemde klant bewijst de huidige leveromvang niet; een locatiebeeld bewijst geen beschikbare capaciteit; ontbrekend openbaar bewijs bewijst niet dat een vaardigheid ontbreekt. Vragenlijsten, locatiebezoek en contractcontrole blijven afzonderlijke stappen.",
     application: "Een gerichte intelligencebeoordeling kan één leveranciersvraag behandelen. Een technische en concurrentiegerichte beoordeling past wanneer processen, locaties of meerdere relaties meer diepgang vragen.",
-    articlePaths: ["/nl/artikelen/wat-is-industriele-concurrentie-intelligentie", "/nl/artikelen/nieuwe-fabriek-openen-versus-volledig-produceren", "/nl/artikelen/batterijfabriek-van-proefproductie-naar-commerciele-schaal"],
+    articlePaths: ["/nl/artikelen/herkomst-composietgrondstoffen-leveranciersrisico", "/nl/artikelen/wat-is-industriele-concurrentie-intelligentie", "/nl/artikelen/nieuwe-fabriek-openen-versus-volledig-produceren", "/nl/artikelen/batterijfabriek-van-proefproductie-naar-commerciele-schaal"],
     servicePaths: ["/nl/diensten/gerichte-intelligencebeoordeling", "/nl/diensten/technische-concurrentie-intelligence"], examplePath: "/nl/voorbeeldcase/vierde-pijler",
   },
   {

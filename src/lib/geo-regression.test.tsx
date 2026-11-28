@@ -72,6 +72,12 @@ describe("GEO content regression", () => {
         expect(dutchIds).toEqual(["cbs-ai-use-company-size-2026", "cbs-ict-small-business-2026"]);
       } else if (nl.slug === "wat-bewijst-een-aangekondigde-fabrieksuitbreiding") {
         expect(dutchIds).toEqual([...englishIds, "umicore-hoboken-growth-2026"]);
+      } else if (nl.slug === "fictieve-ai-case-klantaanvragen-automatiseren") {
+        expect(dutchIds).toEqual([
+          "schneider-sps-industrial-intelligence-2026",
+          "fme-vibe-coding-manufacturing-2026",
+          "nist-generative-ai-profile",
+        ]);
       } else {
         expect(dutchIds).toEqual(englishIds);
       }

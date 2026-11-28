@@ -2,6 +2,7 @@ import type { Locale } from "@/lib/i18n";
 
 const summaries: Record<Locale, Record<string, string>> = {
   en: {
+    "metal-am-supplier-whole-batch-evidence": "A metal AM quotation is not complete when it states printer capacity. This guide compares the accepted quantity after post-processing and inspection. It maps responsibility for each step and tests the replacement route when a fictional batch falls short.",
     "laser-cutting-supplier-independence-check": "Two machine brands are not automatically two independent supply routes. This guide separates legal entity, ownership, service and critical-parts support before a buyer treats offers as diversification. A fictional comparison sheet shows how one unresolved question can change the shortlist.",
     "fictional-ai-case-internal-knowledge-search": "A fictional technical service company tests whether an internal AI search workflow can help employees find approved technical information. The design keeps source passages, document versions and unanswered questions visible. Human specialists remain responsible for interpretation and action.",
     "fictional-ai-case-tender-document-review": "A fictional installation company explores AI-assisted comparison of tender documents. The workflow prepares a traceable requirement matrix and flags possible changes. Technical and commercial reviewers remain responsible for scope, price and contractual commitments.",
@@ -22,9 +23,10 @@ const summaries: Record<Locale, Record<string, string>> = {
     "ai-lasnaadinspectie-test-bestaande-fotos": "Test AI voor lasnaadfoto's op één afgebakend lasnaadtype met vaste beeldcriteria, vooraf vastgelegde vaklabels en een afgescheiden testset. Tel gemiste zichtbare afwijkingen, onterechte meldingen, onbruikbare foto's en herbeoordelingstijd. Een bevoegde vakbeoordelaar houdt de kwaliteitsvrijgave en bepaalt wanneer aanvullende meting nodig is.",
     "ai-productieplanning-maakindustrie-orderfamilie": "Test één orderfamilie met dezelfde historische orders, beschikbare informatie en meetlat voor de huidige regel en een AI-voorstel. Vergelijk niet alleen late orders en wachttijd, maar ook handmatige correcties en technisch onuitvoerbare voorstellen. Een planner houdt de vrijgave en beslist op vooraf gekozen criteria of een beperkte vervolgproef verantwoord is.",
     "marktanalyse-maakindustrie-meerdere-indicatoren": "Eén industriecijfer is context, geen verkoopprognose. Dit artikel vertaalt actuele CBS-signalen naar een praktisch selectiekader voor industriële marktsegmenten. Het resultaat is een shortlist met technische fit, afnemersactiviteit, concurrentiedruk, bronzekerheid en een concrete volgende verificatiestap.",
+    "herkomst-composietgrondstoffen-leveranciersrisico": "Een EU-onderzoek naar de invoer van bepaalde composietgrondstoffen is aanleiding om uw leverroute te controleren. Leg voor één materiaal fabrikantcode, herkomst en productielocatie vast voordat u een tweede offerte als uitwijkmogelijkheid meetelt. Een fictief inkoopblad laat zien welk bewijs inkoop kan opvragen en wat kwaliteit moet beoordelen vóór een wissel.",
     "fictieve-ai-case-aanbestedingsdocumenten-vergelijken": "Een fictief installatiebedrijf onderzoekt AI-ondersteunde vergelijking van aanbestedingsdocumenten. De werkwijze bereidt een herleidbare eisenmatrix voor en markeert mogelijke wijzigingen. Technische en commerciële beoordelaars blijven verantwoordelijk voor omvang, prijs en contractuele toezeggingen.",
     "fictieve-ai-case-gespreksverslagen-automatiseren": "Een fictief onderhoudsteam toetst of toegestane transcripties kunnen worden omgezet in gecontroleerde samenvattingen en actielijsten. De case laat zien waarom instemming, brontoegang, benoemde goedkeuring en bewaring vóór een systeemkoppeling moeten worden ontworpen. Zonder menselijke controle volgt geen operationele wijziging.",
-    "fictieve-ai-case-klantaanvragen-automatiseren": "Een fictieve technische groothandel gebruikt een kleine proef om klantaanvragen te structureren en ontbrekende informatie te signaleren. De werkwijze maakt alleen een intern concept. Medewerkers houden controle over productkeuze, prijs, leverbeloften en externe communicatie.",
+    "fictieve-ai-case-klantaanvragen-automatiseren": "Een fictieve technische groothandel controleert vijf offerteaanvragen op onderdeel, hoeveelheid, materiaal, tekening en gewenste datum. Iedere voorgestelde waarde houdt een zichtbare bron; ontbrekende of tegenstrijdige gegevens blijven expliciet open. De calculator beslist of voorbereiding kan starten, welke vraag nodig is en wanneer de proef moet stoppen.",
     "industriele-ai-beslislus-productie": "Industriële AI wordt operationeel bruikbaar wanneer een signaal via context en verantwoordelijke beslisrechten tot begrensde actie leidt. Een beheerste beslislus legt bewijs, eigenaarschap, goedkeuring, terugval en terugkoppeling vast vóór opschaling. Het doel is een herleidbare beslissing, niet maximale autonomie.",
     "wat-is-industriele-concurrentie-intelligentie": "Bepaal eerst welk besluit uw concurrentieonderzoek moet ondersteunen. Vergelijk directe concurrenten en alternatieven op dezelfde criteria en toets belangrijke claims aan openbare bronnen. Een voorbeeld met verpakkingsmachines laat zien hoe u vastlegt wat bevestigd is en wat nog onbekend blijft.",
     "wat-publieke-beelden-vertellen-over-industriele-capaciteiten": "Dit artikel onderzoekt wat openbare foto's en video's over industriële locaties en apparatuur kunnen laten zien. Beeldsignalen worden pas bruikbaar als herkomst, datum en context tegen andere bronnen zijn getoetst. Een beeld bewijst op zichzelf geen productievolume, bezettingsgraad of actuele output.",
@@ -46,6 +48,7 @@ export function articleSummary(locale: Locale, slug: string) {
 
 const seoDescriptions: Record<Locale, Record<string, string>> = {
   en: {
+    "metal-am-supplier-whole-batch-evidence": "Metal AM supplier qualification: compare accepted batch quantity, post-processing, inspection evidence and replacement lead time before award.",
     "laser-cutting-supplier-independence-check": "Laser-cutting supplier due diligence: verify legal entities, ownership, service and parts before treating two brands as independent options.",
     "fictional-ai-case-internal-knowledge-search": "A fictional SME tests an internal AI knowledge search with source passages, document versions, access controls and human technical review.",
     "fictional-ai-case-tender-document-review": "A fictional installation company tests AI tender document review with traceable requirements, version comparison and human commercial approval.",
@@ -64,9 +67,10 @@ const seoDescriptions: Record<Locale, Record<string, string>> = {
     "ai-lasnaadinspectie-test-bestaande-fotos": "AI voor lasnaadinspectie testen: gebruik één lasnaadtype, vaste foto's, vaklabels, foutentelling en menselijke kwaliteitsvrijgave.",
     "ai-productieplanning-maakindustrie-orderfamilie": "AI voor productieplanning: vergelijk één orderfamilie eerlijk met historische orders, een nulmeting, duidelijke criteria en menselijke vrijgave.",
     "marktanalyse-maakindustrie-meerdere-indicatoren": "Marktanalyse voor de maakindustrie: vertaal CBS-sectorsignalen naar een onderbouwde marktshortlist met technische fit en controleerbare bronnen.",
+    "herkomst-composietgrondstoffen-leveranciersrisico": "Controleer bij de inkoop van composietgrondstoffen de herkomst, gedeelde leverrisico’s en technische geschiktheid van een alternatief.",
     "fictieve-ai-case-aanbestedingsdocumenten-vergelijken": "Een fictief installatiebedrijf toetst AI voor aanbestedingsdocumenten met herleidbare eisen, versiecontrole en menselijke goedkeuring.",
     "fictieve-ai-case-gespreksverslagen-automatiseren": "Een fictief onderhoudsteam toetst AI voor gespreksverslagen en actiepunten, met instemming, brontoegang en duidelijk eigenaarschap.",
-    "fictieve-ai-case-klantaanvragen-automatiseren": "Een fictieve technische groothandel toetst AI voor klantaanvragen zonder productkeuze, prijzen of leverbeloften te automatiseren.",
+    "fictieve-ai-case-klantaanvragen-automatiseren": "AI voor technische offerteaanvragen: controleer onderdeel, hoeveelheid, materiaal, tekening en gewenste datum vóór menselijke calculatie.",
     "industriele-ai-beslislus-productie": "Zo verbindt u signalen, operationele context, besliseigenaarschap en feedback om industriële AI van inzicht naar beheerst handelen te brengen.",
     "wat-is-industriele-concurrentie-intelligentie": "Onderzoek concurrentie in vijf stappen: kies uw concurrenten, vergelijk hun aanbod en toets claims met openbare bronnen. Met een voorbeeld uit de maakindustrie.",
     "wat-publieke-beelden-vertellen-over-industriele-capaciteiten": "Zo beoordeelt u openbare foto's en video's als industrieel bewijs zonder meer te concluderen over planning, capaciteit of productie dan de bron toelaat.",
@@ -85,6 +89,7 @@ export function articleMetadataDescription(locale: Locale, slug: string, fallbac
 export function articleMetadataTitle(locale: Locale, slug: string, fallback: string) {
   const conciseTitles: Record<Locale, Record<string, string>> = {
     en: {
+      "metal-am-supplier-whole-batch-evidence": "Metal AM Supplier: Whole-Batch Evidence",
       "laser-cutting-supplier-independence-check": "Laser-Cutting Supplier Independence Check",
       "fictional-ai-case-internal-knowledge-search": "AI Knowledge Search for SMEs: Fictional Case",
       "fictional-ai-case-tender-document-review": "AI Tender Document Review: Fictional Case",
@@ -100,13 +105,14 @@ export function articleMetadataTitle(locale: Locale, slug: string, fallback: str
     },
     nl: {
       "werkbon-tekeningrevisie-controleren-voor-productie": "Werkbon en tekeningrevisie controleren",
+      "herkomst-composietgrondstoffen-leveranciersrisico": "Herkomst van composietgrondstoffen controleren",
       "ai-lasnaadinspectie-test-bestaande-fotos": "AI-lasnaadinspectie: test met bestaande foto's",
       "ai-productieplanning-maakindustrie-orderfamilie": "AI-productieplanning: test één orderfamilie",
       "marktanalyse-maakindustrie-meerdere-indicatoren": "Marktanalyse maakindustrie: van cijfer naar marktkeuze",
       "fictieve-ai-case-interne-kennisbank": "AI-kennisbank voor technische service testen",
       "fictieve-ai-case-aanbestedingsdocumenten-vergelijken": "Fictieve AI-case: aanbestedingsdocumenten vergelijken",
       "fictieve-ai-case-gespreksverslagen-automatiseren": "Fictieve AI-case: gespreksverslagen automatiseren",
-      "fictieve-ai-case-klantaanvragen-automatiseren": "Fictieve AI-case: klantaanvragen structureren",
+      "fictieve-ai-case-klantaanvragen-automatiseren": "Fictieve AI-case: aanvraagcontrole vóór calculatie",
       "industriele-ai-beslislus-productie": "Beslislussen voor industriële AI in productie",
       "wat-is-industriele-concurrentie-intelligentie": "Onderzoek concurrentie: vijf stappen voor de industrie",
       "wat-publieke-beelden-vertellen-over-industriele-capaciteiten": "Openbare beelden en industriële capaciteit",
