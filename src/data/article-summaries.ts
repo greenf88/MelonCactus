@@ -24,7 +24,6 @@ const summaries: Record<Locale, Record<string, string>> = {
     "ai-productieplanning-maakindustrie-orderfamilie": "Test één orderfamilie met dezelfde historische orders, beschikbare informatie en meetlat voor de huidige regel en een AI-voorstel. Vergelijk niet alleen late orders en wachttijd, maar ook handmatige correcties en technisch onuitvoerbare voorstellen. Een planner houdt de vrijgave en beslist op vooraf gekozen criteria of een beperkte vervolgproef verantwoord is.",
     "marktanalyse-maakindustrie-meerdere-indicatoren": "Eén industriecijfer is context, geen verkoopprognose. Dit artikel vertaalt actuele CBS-signalen naar een praktisch selectiekader voor industriële marktsegmenten. Het resultaat is een shortlist met technische fit, afnemersactiviteit, concurrentiedruk, bronzekerheid en een concrete volgende verificatiestap.",
     "herkomst-composietgrondstoffen-leveranciersrisico": "Een EU-onderzoek naar de invoer van bepaalde composietgrondstoffen is aanleiding om uw leverroute te controleren. Leg voor één materiaal fabrikantcode, herkomst en productielocatie vast voordat u een tweede offerte als uitwijkmogelijkheid meetelt. Een fictief inkoopblad laat zien welk bewijs inkoop kan opvragen en wat kwaliteit moet beoordelen vóór een wissel.",
-    "fictieve-ai-case-interne-kennisbank": "Een fictief technisch dienstverlenend bedrijf toetst of een interne AI-zoekfunctie medewerkers naar goedgekeurde technische informatie kan leiden. Bronpassages, documentversies en onbeantwoorde vragen blijven zichtbaar. Technische specialisten blijven verantwoordelijk voor interpretatie en handelen.",
     "fictieve-ai-case-aanbestedingsdocumenten-vergelijken": "Een fictief installatiebedrijf onderzoekt AI-ondersteunde vergelijking van aanbestedingsdocumenten. De werkwijze bereidt een herleidbare eisenmatrix voor en markeert mogelijke wijzigingen. Technische en commerciële beoordelaars blijven verantwoordelijk voor omvang, prijs en contractuele toezeggingen.",
     "fictieve-ai-case-gespreksverslagen-automatiseren": "Een fictief onderhoudsteam toetst of toegestane transcripties kunnen worden omgezet in gecontroleerde samenvattingen en actielijsten. De case laat zien waarom instemming, brontoegang, benoemde goedkeuring en bewaring vóór een systeemkoppeling moeten worden ontworpen. Zonder menselijke controle volgt geen operationele wijziging.",
     "fictieve-ai-case-klantaanvragen-automatiseren": "Een fictieve technische groothandel controleert vijf offerteaanvragen op onderdeel, hoeveelheid, materiaal, tekening en gewenste datum. Iedere voorgestelde waarde houdt een zichtbare bron; ontbrekende of tegenstrijdige gegevens blijven expliciet open. De calculator beslist of voorbereiding kan starten, welke vraag nodig is en wanneer de proef moet stoppen.",
@@ -37,6 +36,7 @@ const summaries: Record<Locale, Record<string, string>> = {
     "nieuwe-fabriek-openen-versus-volledig-produceren": "De opening van Infineons fabriek in Dresden laat zien waarom een projectmijlpaal niet gelijkstaat aan stabiele productie van elk product. Investeringen en capaciteitsuitspraken tonen de plannen en gemelde voortgang van het bedrijf. Zij bewijzen niet onafhankelijk de huidige leveringen, opbrengst of beschikbaarheid van een specifiek component.",
     "batterijfabriek-van-proefproductie-naar-commerciele-schaal": "De Europese Battery Booster Facility vestigt de aandacht op de stap van proefproductie naar commerciële batterijcelproductie. Aangekondigde GWh-capaciteit, geïnstalleerde apparatuur en stabiele gekwalificeerde output zijn verschillende maten. De regeling bewijst niet dat een afzonderlijke fabriek haar doel al heeft bereikt.",
     "asml-capaciteitsprognose-wat-zeggen-de-cijfers": "Dit artikel leest de capaciteitsverwachting van ASML als een prognose met aannames, niet als een bereikt resultaat. Openbare cijfers kunnen de beoogde productieschaal en timing verduidelijken. Zij bewijzen niet dat een toekomstig productie- of leverdoel al is gerealiseerd.",
+    "fictieve-ai-case-interne-kennisbank": "Een fictief technisch servicebedrijf vergelijkt een AI-kennisbank met gewoon zoeken op vijf vragen. Het team controleert per antwoord de bronpassage, geldige versie en toegestane gebruikersrol. Het testblad laat zien welk correctiewerk overblijft en wanneer een specialist nodig is.",
   },
 };
 
@@ -68,7 +68,6 @@ const seoDescriptions: Record<Locale, Record<string, string>> = {
     "ai-productieplanning-maakindustrie-orderfamilie": "AI voor productieplanning: vergelijk één orderfamilie eerlijk met historische orders, een nulmeting, duidelijke criteria en menselijke vrijgave.",
     "marktanalyse-maakindustrie-meerdere-indicatoren": "Marktanalyse voor de maakindustrie: vertaal CBS-sectorsignalen naar een onderbouwde marktshortlist met technische fit en controleerbare bronnen.",
     "herkomst-composietgrondstoffen-leveranciersrisico": "Controleer bij de inkoop van composietgrondstoffen de herkomst, gedeelde leverrisico’s en technische geschiktheid van een alternatief.",
-    "fictieve-ai-case-interne-kennisbank": "Een fictief mkb-bedrijf toetst een interne AI-kennisbank met bronpassages, documentversies, toegangsbeheer en menselijke technische controle.",
     "fictieve-ai-case-aanbestedingsdocumenten-vergelijken": "Een fictief installatiebedrijf toetst AI voor aanbestedingsdocumenten met herleidbare eisen, versiecontrole en menselijke goedkeuring.",
     "fictieve-ai-case-gespreksverslagen-automatiseren": "Een fictief onderhoudsteam toetst AI voor gespreksverslagen en actiepunten, met instemming, brontoegang en duidelijk eigenaarschap.",
     "fictieve-ai-case-klantaanvragen-automatiseren": "AI voor technische offerteaanvragen: controleer onderdeel, hoeveelheid, materiaal, tekening en gewenste datum vóór menselijke calculatie.",
@@ -79,6 +78,7 @@ const seoDescriptions: Record<Locale, Record<string, string>> = {
     "hoe-industriele-bedrijven-concurrentie-informatie-prijsgeven": "Websites, vacatures en beelden kunnen samen meer over een industriebedrijf onthullen. Lees hoe u eigen openbaarmakingen proportioneel beoordeelt.",
     "wat-bewijst-een-aangekondigde-fabrieksuitbreiding": "Fabrieksuitbreiding volgen als leverancier: onderscheid investeringsbesluit, werkpakket en inkooproute voordat u calculatietijd reserveert.",
     "batterijfabriek-van-proefproductie-naar-commerciele-schaal": "Aangekondigde batterijcapaciteit is geen gerealiseerde productie. De EU Battery Booster Facility toont de stap van proefserie naar commerciële schaal.",
+    "fictieve-ai-case-interne-kennisbank": "Test een AI-kennisbank voor technische service met vijf fictieve vragen over bronversies, toegangsrechten en correctiewerk. Inclusief testblad.",
   },
 };
 
@@ -109,7 +109,7 @@ export function articleMetadataTitle(locale: Locale, slug: string, fallback: str
       "ai-lasnaadinspectie-test-bestaande-fotos": "AI-lasnaadinspectie: test met bestaande foto's",
       "ai-productieplanning-maakindustrie-orderfamilie": "AI-productieplanning: test één orderfamilie",
       "marktanalyse-maakindustrie-meerdere-indicatoren": "Marktanalyse maakindustrie: van cijfer naar marktkeuze",
-      "fictieve-ai-case-interne-kennisbank": "Fictieve AI-case: interne kennisbank voor het mkb",
+      "fictieve-ai-case-interne-kennisbank": "AI-kennisbank voor technische service testen",
       "fictieve-ai-case-aanbestedingsdocumenten-vergelijken": "Fictieve AI-case: aanbestedingsdocumenten vergelijken",
       "fictieve-ai-case-gespreksverslagen-automatiseren": "Fictieve AI-case: gespreksverslagen automatiseren",
       "fictieve-ai-case-klantaanvragen-automatiseren": "Fictieve AI-case: aanvraagcontrole vóór calculatie",
