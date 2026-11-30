@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-labelledby="title desc">
+  <title id="title">A fictional material cost bridge</title>
+  <desc id="desc">Original price €100 includes €40 material. Twelve percent of that material share adds €4.80. A conditional price of €104.80 leaves €7.20 to explain against the €112 quotation. Other costs and the purchasing basis are assumed unchanged.</desc>
+  <rect width="760" height="1100" fill="#F7F5EE"/>
+  <g font-family="Arial, sans-serif">
+    <text x="40" y="52" fill="#173D2D" font-size="27" font-weight="700">FICTIONAL EXAMPLE</text>
+    <text x="40" y="111" fill="#18201D" font-family="Georgia, serif" font-size="43">Follow the cost change</text>
+    <rect x="40" y="152" width="680" height="183" rx="20" fill="#173D2D"/>
+    <text x="68" y="194" fill="#DCE5DC" font-size="28" font-weight="700">ORIGINAL UNIT PRICE</text>
+    <text x="68" y="259" fill="#FFFFFF" font-size="58">€100.00</text>
+    <text x="68" y="309" fill="#FFFFFF" font-size="30">€40 material + €60 other costs</text>
+    <path d="M380 335V365" stroke="#8A5A35" stroke-width="5"/>
+    <rect x="40" y="365" width="680" height="183" rx="20" fill="#E8E1D4" stroke="#8A5A35"/>
+    <text x="68" y="407" fill="#704628" font-size="28" font-weight="700">MATERIAL CHANGE</text>
+    <text x="68" y="472" fill="#18201D" font-size="58">€40 × 12% = €4.80</text>
+    <text x="68" y="522" fill="#454C48" font-size="30">Assume other costs unchanged</text>
+    <path d="M380 548V578" stroke="#8A5A35" stroke-width="5"/>
+    <rect x="40" y="578" width="680" height="183" rx="20" fill="#DCE5DC" stroke="#6E8B7A"/>
+    <text x="68" y="620" fill="#173D2D" font-size="28" font-weight="700">CONDITIONAL UNIT PRICE</text>
+    <text x="68" y="685" fill="#173D2D" font-size="58">€104.80</text>
+    <text x="68" y="735" fill="#18201D" font-size="30">A 4.8% unit-price increase</text>
+    <rect x="40" y="799" width="680" height="192" rx="20" fill="#FFFFFF" stroke="#8A5A35"/>
+    <text x="68" y="843" fill="#704628" font-size="28" font-weight="700">SUPPLIER QUOTES €112.00</text>
+    <text x="68" y="909" fill="#18201D" font-size="50">€7.20 still to explain</text>
+    <text x="68" y="960" fill="#454C48" font-size="30">Request the remaining cost bridge</text>
+    <text x="40" y="1042" fill="#454C48" font-size="28">Illustration only · excluding VAT</text>
+    <text x="40" y="1080" fill="#454C48" font-size="28">Matching specification and price period</text>
+  </g>
+</svg>
