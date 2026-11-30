@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">A fictional material cost bridge</title>
+  <desc id="desc">A €100 unit price contains €40 material and €60 other costs. A 12 percent material increase adds €4.80 under unchanged assumptions. The conditional price is €104.80. A €112 quotation leaves €7.20 per unit to explain.</desc>
+  <rect width="1200" height="760" fill="#F7F5EE"/>
+  <g font-family="Arial, sans-serif">
+    <text x="64" y="66" fill="#173D2D" font-size="20" font-weight="700" letter-spacing="2">FICTIONAL PURCHASING EXAMPLE</text>
+    <text x="64" y="122" fill="#18201D" font-family="Georgia, serif" font-size="38">Which part of the price actually changed?</text>
+    <rect x="64" y="176" width="316" height="298" rx="20" fill="#173D2D"/>
+    <text x="92" y="220" fill="#DCE5DC" font-size="20" font-weight="700">ORIGINAL UNIT PRICE</text>
+    <text x="92" y="295" fill="#FFFFFF" font-size="56">€100.00</text>
+    <text x="92" y="352" fill="#FFFFFF" font-size="24">€40 material</text>
+    <text x="92" y="393" fill="#FFFFFF" font-size="24">€60 other costs</text>
+    <text x="92" y="439" fill="#DCE5DC" font-size="19">Same specification and quantity</text>
+    <rect x="410" y="176" width="316" height="298" rx="20" fill="#E8E1D4" stroke="#8A5A35"/>
+    <text x="438" y="220" fill="#704628" font-size="20" font-weight="700">MATERIAL CHANGE</text>
+    <text x="438" y="295" fill="#18201D" font-size="56">+ €4.80</text>
+    <text x="438" y="352" fill="#18201D" font-size="24">€40 × 12%</text>
+    <text x="438" y="393" fill="#454C48" font-size="21">Matching price period</text>
+    <text x="438" y="439" fill="#454C48" font-size="19">Other costs assumed unchanged</text>
+    <rect x="756" y="176" width="380" height="298" rx="20" fill="#DCE5DC" stroke="#6E8B7A"/>
+    <text x="784" y="220" fill="#173D2D" font-size="20" font-weight="700">CONDITIONAL UNIT PRICE</text>
+    <text x="784" y="295" fill="#173D2D" font-size="56">€104.80</text>
+    <text x="784" y="352" fill="#18201D" font-size="24">€100 + €4.80</text>
+    <text x="784" y="393" fill="#454C48" font-size="21">4.8% of the original unit price</text>
+    <text x="784" y="439" fill="#454C48" font-size="19">Subject to the stated assumptions</text>
+    <path d="M380 326H410 M726 326H756" stroke="#8A5A35" stroke-width="4"/>
+    <rect x="64" y="514" width="1072" height="154" rx="20" fill="#FFFFFF" stroke="#8A5A35"/>
+    <text x="92" y="556" fill="#704628" font-size="20" font-weight="700">SUPPLIER QUOTES €112.00</text>
+    <text x="92" y="607" fill="#18201D" font-size="32">€112.00 − €104.80 = €7.20 per unit to explain</text>
+    <text x="92" y="645" fill="#454C48" font-size="21">Ask for the remaining cost changes, their periods and supporting evidence.</text>
+    <text x="64" y="717" fill="#454C48" font-size="20">Illustration only · amounts exclude VAT · material-price arithmetic</text>
+  </g>
+</svg>

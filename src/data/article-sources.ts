@@ -555,4 +555,40 @@ export const articleSources = {
       nl: "Officieel vrijwillig NIST-profiel over risico's van generatieve AI, waaronder confabulatie, informatie-integriteit en overmatig menselijk vertrouwen. Het is sectoroverstijgende richtlijn, geen certificering of validatie van de fictieve proef.",
     },
   },
+  cbsCbamCostEstimate2026: {
+    id: "cbs-cbam-cost-estimate-2026",
+    organization: "Statistics Netherlands (CBS)",
+    title: "CO2-heffing voor import bedraagt ruim 120 miljoen euro in eerste halfjaar",
+    url: "https://www.cbs.nl/nl-nl/nieuws/2026/48/co2-heffing-voor-import-bedraagt-ruim-120-miljoen-euro-in-eerste-halfjaar",
+    date: "2026-11-26",
+    dateKind: "published",
+    datePrecision: "day",
+    accessed: "2026-11-30",
+    note: {
+      en: "Official provisional estimate for Dutch imports in January–June 2026. The table labels the amount as estimated costs. Individual supplier exposure, contractual recovery and actual payments require separate evidence.",
+      nl: "Officiële voorlopige raming voor Nederlandse invoer in januari–juni 2026. De tabel benoemt geraamde kosten. De blootstelling van een leverancier, contractuele doorberekening en daadwerkelijke betalingen vragen afzonderlijk bewijs.",
+    },
+  },
+  commissionCbamCertificatePrices: {
+    id: "ec-cbam-certificate-price-periods",
+    organization: "European Commission · Taxation and Customs Union",
+    title: "Price of CBAM certificates",
+    url: "https://taxation-customs.ec.europa.eu/carbon-border-adjustment-mechanism/price-cbam-certificates_en",
+    accessed: "2026-11-30",
+    note: {
+      en: "Official methodology and period guidance checked on 30 November 2026. It describes quarterly prices for 2026 imports and purchases from February 2027. A quotation's product scope, emissions and contractual treatment still need assessment. No page publication date is stated.",
+      nl: "Officiële methode en periode-uitleg, gecontroleerd op 30 november 2026. De pagina beschrijft kwartaalprijzen voor invoer in 2026 en aankoop vanaf februari 2027. Productbereik, emissies en contractuele behandeling van een offerte vragen verdere beoordeling. Een publicatiedatum van de pagina ontbreekt.",
+    },
+  },
+  neaCbamCertificates: {
+    id: "nea-cbam-certificate-payment-timing",
+    organization: "Dutch Emissions Authority (NEa)",
+    title: "CBAM-certificaten",
+    url: "https://www.emissieautoriteit.nl/regelgeving/cbam/verplichtingen/cbam-certificaten",
+    accessed: "2026-11-30",
+    note: {
+      en: "Official guidance states that purchases for 2026 imports start in 2027 and payment occurs on purchase. It also describes quarterly price periods for 2026. This is general regulatory context; supplier invoices and the buyer's commercial agreement remain separate evidence. No publication date is stated.",
+      nl: "Officiële uitleg vermeldt dat aankoop voor invoer in 2026 in 2027 begint en betaling bij aankoop plaatsvindt. Zij beschrijft ook kwartaalprijzen voor 2026. Dit is algemene regelgevingscontext; leveranciersfacturen en de commerciële afspraak met de koper blijven afzonderlijk bewijs. Een publicatiedatum ontbreekt.",
+    },
+  },
 } satisfies Record<string, ArticleSource>;
