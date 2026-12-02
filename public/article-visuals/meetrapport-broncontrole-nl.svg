@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
   <title id="title">Een meetregel overnemen met behoud van haar bron</title>
-  <desc id="desc">Fictieve meetregel M-01 bevat 12,05 mm in MR-FICT-001, revisie B, p. 1, tabel 1, rij 1. Waarde, eenheid, bronlocatie en versie blijven gekoppeld. Vaste controles signaleren verschillen. Een bevoegde medewerker beoordeelt de overdracht en houdt onopgeloste punten open.</desc>
+  <desc id="desc">Voorbeeldmeetregel M-01 bevat 12,05 mm in MR-FICT-001, revisie B, p. 1, tabel 1, rij 1. Waarde, eenheid, bronlocatie en versie blijven gekoppeld. Vaste controles signaleren verschillen. Een bevoegde medewerker beoordeelt de overdracht en houdt onopgeloste punten open.</desc>
   <rect width="1200" height="760" fill="#F7F5EE"/>
   <g font-family="Arial, sans-serif">
-    <text x="64" y="66" fill="#173D2D" font-size="22" font-weight="700" letter-spacing="2">FICTIEF MEETRAPPORT</text>
+    <text x="64" y="66" fill="#173D2D" font-size="22" font-weight="700" letter-spacing="2">VOORBEELDMEETRAPPORT</text>
     <text x="64" y="122" fill="#18201D" font-family="Georgia, serif" font-size="40">Bewaar waarde, eenheid en herkomst samen</text>
     <rect x="64" y="176" width="342" height="350" rx="20" fill="#173D2D"/>
     <text x="92" y="220" fill="#DCE5DC" font-size="23" font-weight="700">BRONREGEL M-01</text>

@@ -44,16 +44,16 @@ export default async function InsightPage({ params }: Props) {
   return <article>
     <header className="article-header"><Container>
       <Breadcrumbs items={[{ label: "Insights", href: "/insights" }, { label: insight.title }]} />
-      <p className="eyebrow">{isAiCase ? "Fictional practical AI case" : "Industrial intelligence insight"}</p>
+      <p className="eyebrow">{isAiCase ? "Practical AI example" : "Industrial intelligence insight"}</p>
       <h1>{insight.title}</h1>
       <p className="page-intro">{insight.description}</p>
+      {isAiCase ? <p className="fictional-case-notice">This worked example shows how the application could be set up. It does not describe a specific client engagement.</p> : null}
       <p className="article-meta"><span>Published <time dateTime={insight.date}>{insight.displayDate}</time></span>{insight.modifiedDate && insight.displayModifiedDate ? <span>Updated <time dateTime={insight.modifiedDate}>{insight.displayModifiedDate}</time></span> : null}<span>{articleReadingLabel(insight, "en")}</span><span>By <Link href="/about">MelonCactus</Link></span>{insight.sources?.length ? <span>Editorial contact: <Link href="/about#rick-groeneveld">Rick Groeneveld</Link></span> : null}</p>
     </Container></header>
     <Container className="article-layout">
       <aside className="article-aside"><p>In this article</p><ol>{insight.sections.map((section, index) => <li key={section.heading}><a href={`#section-${index + 1}`}>{section.heading}</a></li>)}{insight.sources?.length ? <li><a href="#section-sources">Sources</a></li> : null}</ol></aside>
       <div className="article-body">
         <section className="article-summary"><h2>In brief</h2><p>{articleSummary("en", insight.slug)}</p></section>
-        {isAiCase ? <aside className="fictional-case-notice" aria-label="Fictional case notice"><strong>Fictional scenario.</strong> This article does not describe a MelonCactus client, completed assignment or measured result. It illustrates a possible approach and the controls that would need to be tested.</aside> : null}
         <ArticleContent insight={insight} idPrefix="section" locale="en" />
         <section className="article-related"><h2>Continue exploring</h2><ul>{isAiCase ? <li><Link href="/ai-help-netherlands">Practical AI help for SMEs in the Netherlands</Link></li> : null}{topic ? <><li><Link href={`/topics/${topic.slug}`}>{topic.title}</Link></li>{topic.servicePaths.slice(0, 1).map((servicePath) => <li key={servicePath}><Link href={servicePath}>{getServiceDetail("en", servicePath.split("/").at(-1) ?? "")?.title ?? "Public Profile Exposure Scan"}</Link></li>)}</> : null}{related.map((item) => <li key={item.slug}><Link href={`/insights/${item.slug}`}>{item.title}</Link></li>)}</ul></section>
         {isAiCase
@@ -62,6 +62,6 @@ export default async function InsightPage({ params }: Props) {
       </div>
     </Container>
     <StructuredData data={breadcrumbSchema("en", [{ name: "Insights", path: "/insights" }, { name: insight.title, path }])} />
-    <StructuredData data={{ "@context": "https://schema.org", "@type": "Article", "@id": `${url}#article`, headline: insight.title, description: insight.description, articleSection: isAiCase ? "Fictional practical AI case" : "Industrial intelligence", inLanguage: "en", datePublished: insight.date, dateModified: insight.modifiedDate ?? insight.date, mainEntityOfPage: url, image: socialImageMetadata("en", "article", insight.title, insight.slug).openGraph.images[0].url, author: { "@id": entityIds.organization }, publisher: { "@id": entityIds.organization }, ...(insight.sources?.length ? { citation: insight.sources.map((source) => source.url) } : {}) }} />
+    <StructuredData data={{ "@context": "https://schema.org", "@type": "Article", "@id": `${url}#article`, headline: insight.title, description: insight.description, articleSection: isAiCase ? "Practical AI example" : "Industrial intelligence", inLanguage: "en", datePublished: insight.date, dateModified: insight.modifiedDate ?? insight.date, mainEntityOfPage: url, image: socialImageMetadata("en", "article", insight.title, insight.slug).openGraph.images[0].url, author: { "@id": entityIds.organization }, publisher: { "@id": entityIds.organization }, ...(insight.sources?.length ? { citation: insight.sources.map((source) => source.url) } : {}) }} />
   </article>;
 }

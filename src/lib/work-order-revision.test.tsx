@@ -11,11 +11,11 @@ import { counterpartPath, localizedAlternates, standaloneArticlePaths } from "@/
 describe("zelfstandige handleiding voor werkbon- en revisiecontrole", () => {
   const path = "/nl/artikelen/werkbon-tekeningrevisie-controleren-voor-productie";
 
-  it("houdt de vaste regel, vijf fictieve documenten en menselijke beslisgrens zichtbaar", () => {
+  it("houdt de vaste regel, vijf voorbeeldwerkbonnen en menselijke beslisgrens zichtbaar", () => {
     const copy = JSON.stringify(workOrderRevisionInsightNl.sections);
     expect(workOrderRevisionInsightNl.kind).toBe("practical-ai-guide");
-    expect(copy).toContain("volledig fictief");
-    expect(copy).toContain("geen klant, uitgevoerde opdracht of gemeten resultaat");
+    expect(copy).toContain("Het oefenblad bevat vijf voorbeeldwerkbonnen");
+    expect(copy).toContain("vooraf vastgelegde verwachte uitkomst");
     for (const document of ["WB-01", "WB-02", "WB-03", "WB-04", "WB-05"]) expect(copy).toContain(document);
     expect(copy).toContain("werkvoorbereiding");
     expect(copy).toContain("Geen AI voor velden die al betrouwbaar en gestructureerd beschikbaar zijn");
@@ -45,7 +45,7 @@ describe("zelfstandige handleiding voor werkbon- en revisiecontrole", () => {
       params: Promise.resolve({ slug: workOrderRevisionInsightNl.slug }),
     }));
     expect(indexHtml).toContain("Werkbon en tekeningrevisie controleren vóór productie");
-    expect(articleHtml).toContain("Fictief proefblad met vijf werkbonnen");
+    expect(articleHtml).toContain("Oefenblad met vijf werkbonnen");
     expect(articleHtml).toContain("Uitleg van de werkbon- en revisiecontrole in tekst");
     expect(articleHtml).toContain("/article-visuals/werkbon-tekeningrevisie-proef-nl.svg");
     expect(articleHtml).toContain('href="/nl/ai-hulp-twente"');

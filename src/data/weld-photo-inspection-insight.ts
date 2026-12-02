@@ -27,6 +27,8 @@ export const weldPhotoInspectionInsightNl: Insight = {
   description: "Een praktische handleiding voor een afgebakende AI-proef met bestaande lasnaadfoto's, vaklabels, een afgescheiden testset en menselijke kwaliteitsvrijgave.",
   date: "2026-11-13",
   displayDate: "13 november 2026",
+  modifiedDate: "2026-12-02",
+  displayModifiedDate: "2 december 2026",
   kind: "practical-ai-guide",
   visual: weldPhotoTrialVisual,
   sources: [
@@ -69,15 +71,15 @@ export const weldPhotoInspectionInsightNl: Insight = {
       ],
     },
     {
-      heading: "Werk één fictieve proef uit voor een metaalbedrijf in Twente",
+      heading: "Werk één fotoproef uit voor een metaalbedrijf in Twente",
       paragraphs: [
-        "Het volgende voorbeeld is volledig fictief. Het beschrijft geen klant, uitgevoerde opdracht of gemeten resultaat. Een metaalbedrijf in Twente maakt stalen machinebeugels met één terugkerend hoeklasdetail. De kwaliteitsmedewerker beschikt over bestaande foto's die tijdens eerdere controles zijn gemaakt. Het bedrijf wil weten of een AI-proef foto's met een mogelijk zichtbare afwijking kan voorselecteren zonder de kwaliteitsbeslissing te automatiseren.",
+        "Neem als uitgangspunt een metaalbedrijf in Twente met stalen machinebeugels en één terugkerend hoeklasdetail. Voor dit werkvoorbeeld veronderstellen we dat de kwaliteitsmedewerker bestaande controlefoto's mag gebruiken. Een proef zou kunnen toetsen of AI foto's met een mogelijk zichtbare afwijking kan voorselecteren voor de vakbeoordelaar.",
         "Eerst kiest de vakbeoordelaar alleen foto's van hetzelfde product, lasproces en lasnaadtype. De medewerker markeert zichtbare afwijking volgens het afgesproken fotocriterium, geen zichtbare afwijking, twijfel of onbruikbaar. Foto's met spiegeling, onscherpte of onvoldoende zicht worden niet alsnog als goed of fout gelabeld. Ze vormen een aparte categorie die laat zien hoeveel werk een beter opnameproces vraagt.",
         "Daarna wordt de set per fysiek onderdeel gescheiden. Eén deel mag voor ontwikkeling en afstelling worden gebruikt. De definitieve testset blijft gesloten totdat de methode en beslisdrempel zijn vastgelegd. Zo kan een leverancier of intern team het model niet ongemerkt op de eindtoets afstemmen.",
       ],
       table: {
-        caption: "Fictief proefblad vóór de eerste modelvergelijking",
-        headers: ["Vastleggen", "Keuze in het fictieve voorbeeld", "Bewijsgrens"],
+        caption: "Oefenblad vóór de eerste modelvergelijking",
+        headers: ["Vastleggen", "Keuze in het werkvoorbeeld", "Bewijsgrens"],
         rows: [
           ["Scope", "Eén hoeklasdetail op één stalen machinebeugel", "Geen uitspraak over andere producten of lasprocessen"],
           ["Referentie", "Labels van een aangewezen vakbeoordelaar", "Label is een beoordeling onder het fotocriterium, geen universele waarheid"],
@@ -90,7 +92,7 @@ export const weldPhotoInspectionInsightNl: Insight = {
     {
       heading: "Meet fouten én het extra beoordelingswerk",
       paragraphs: [
-        { text: "Fraunhofer IPT beschreef in 2024 een demonstratie waarbij een vooraf getraind deep-learningmodel camerabeelden van lasnaden op batterijmodules analyseerde. Dat laat zien dat beeldanalyse op een specifiek lasprobleem technisch kan worden onderzocht. De publicatie valideert echter niet een andere las, camera, beoordelingsregel of productieomgeving en levert geen resultaat voor het fictieve voorbeeld in dit artikel.", sourceIds: ["fraunhofer-weld-vision-2024"] },
+        { text: "Fraunhofer IPT beschreef in 2024 een demonstratie waarbij een vooraf getraind deep-learningmodel camerabeelden van lasnaden op batterijmodules analyseerde. Dat laat zien dat beeldanalyse op een specifiek lasprobleem technisch kan worden onderzocht. De publicatie valideert echter niet een andere las, camera, beoordelingsregel of productieomgeving en levert geen resultaat voor de hier voorgestelde proef.", sourceIds: ["fraunhofer-weld-vision-2024"] },
         "Vergelijk de AI-uitvoer daarom alleen met de vooraf vastgelegde labels op dezelfde gesloten testset. Tel niet slechts hoeveel foto's overeenkomen. Een gemiste zichtbare afwijking heeft een andere betekenis dan een onterechte melding. Ook een grote groep twijfelgevallen of onbruikbare foto's kan de proef onpraktisch maken, zelfs wanneer de overige classificaties vaak overeenkomen.",
         "Meet tenslotte de minuten die de vakbeoordelaar nodig heeft om meldingen, twijfel en onbruikbare foto's te herbeoordelen. Een systeem dat veel markeert kan op papier voorzichtig lijken en toch meer werk veroorzaken. Het relevante resultaat is niet alleen modelnauwkeurigheid, maar de kwaliteit en belasting van de volledige beslisroute.",
       ],

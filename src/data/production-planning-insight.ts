@@ -27,6 +27,8 @@ export const productionPlanningInsightNl: Insight = {
   description: "Een praktische handleiding voor een afgebakende AI-proef met historische productieorders, een eerlijke nulmeting en menselijke vrijgave.",
   date: "2026-11-09",
   displayDate: "9 november 2026",
+  modifiedDate: "2026-12-02",
+  displayModifiedDate: "2 december 2026",
   kind: "practical-ai-guide",
   visual: productionPlanningVisual,
   sources: [articleSources.kortProductionPlanning],
@@ -57,9 +59,9 @@ export const productionPlanningInsightNl: Insight = {
       },
     },
     {
-      heading: "Gebruik een fictief plaatwerkvoorbeeld",
+      heading: "Vergelijk twee planningen voor één plaatwerkpakket",
       paragraphs: [
-        "Onderstaand voorbeeld is fictief en beschrijft geen klant, uitgevoerde opdracht of gemeten resultaat. Een plaatwerkbedrijf in Oost-Nederland kiest zestig historische orders die lasersnijden en kanten vereisen. De planner gebruikte destijds een vaste regel: vroegste beloofde datum eerst, met een beperkte materiaalgroepering om onnodige wissels te voorkomen.",
+        "Voor dit werkvoorbeeld nemen we zestig historische orders voor lasersnijden en kanten bij een plaatwerkbedrijf in Oost-Nederland. De veronderstelde nulmeting is een vaste regel die de vroegste beloofde datum voorrang geeft en beperkt op materiaal groepeert. Het aantal orders en de gekozen regel zijn uitgangspunten voor de oefening.",
         "Voor iedere order wordt de toen bekende materiaalstatus, geplande bewerkingstijd, beloofde datum, gereedschapsbehoefte en machinebeschikbaarheid vastgelegd. De bestaande regel maakt planning A. Een afgeschermd model maakt planning B, zonder productieorders vrij te geven of gegevens uit de toekomst te zien. De planner ontvangt beide voorstellen met dezelfde ordernummers en controleert of de volgorde technisch uitvoerbaar is.",
         "Het doel is niet bewijzen dat ‘AI beter plant’. De vraag is smaller: levert planning B op dit orderpakket een bruikbare verbetering op zonder meer onuitvoerbare voorstellen of handmatige correcties? Als een eenvoudige aangepaste regel hetzelfde resultaat geeft, kan die regel de verstandigere oplossing zijn.",
       ],

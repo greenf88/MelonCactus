@@ -9,9 +9,9 @@ const measurementReportVisual: ArticleVisual = {
   mobileHeight: 1100,
   src: "/article-visuals/meetrapport-broncontrole-nl.svg",
   mobileSrc: "/article-visuals/meetrapport-broncontrole-nl-mobile.svg",
-  alt: "Fictieve meetregel M-01 met waarde 12,05 mm wordt samen met rapport MR-FICT-001, revisie B en bronlocatie p. 1, tabel 1, rij 1 overgenomen. Een vaste controle vergelijkt de velden en een medewerker beoordeelt de overdracht.",
+  alt: "Voorbeeldmeetregel M-01 met waarde 12,05 mm wordt samen met rapport MR-FICT-001, revisie B en bronlocatie p. 1, tabel 1, rij 1 overgenomen. Een vaste controle vergelijkt de velden en een medewerker beoordeelt de overdracht.",
   title: "De meetwaarde houdt haar bron bij zich",
-  caption: "Fictief voorbeeld. Bewaar kenmerk-ID, waarde, eenheid, bronlocatie en versie als één herleidbare regel. Een afwijking of ontbrekend gegeven gaat naar de beoordelaar.",
+  caption: "Bewaar kenmerk-ID, waarde, eenheid, bronlocatie en versie als één herleidbare regel. Een afwijking of ontbrekend gegeven gaat naar de beoordelaar.",
   explanationLabel: "Uitleg van de meetrapportcontrole in tekst",
   details: [
     { label: "Bronregel", text: "M-01 bevat 12,05 mm in MR-FICT-001, revisie B, p. 1, tabel 1, rij 1. Deze oorspronkelijke notatie blijft beschikbaar." },
@@ -24,7 +24,7 @@ const measurementReportVisual: ArticleVisual = {
 export const measurementReportInsightNl: Insight = {
   slug: "ai-meetrapport-controleren-waarden-eenheden",
   title: "AI bij meetrapporten: controleer waarden, eenheden en bronnen",
-  description: "Vergelijk handmatige en AI-ondersteunde voorbereiding van een fictief meetrapport. Houd waarden, eenheden, bronlocaties en menselijke beoordeling zichtbaar.",
+  description: "Vergelijk handmatige en AI-ondersteunde voorbereiding van meetrapporten. Controleer waarden, eenheden en bronlocaties, met menselijke beoordeling vóór overdracht.",
   date: "2026-12-02",
   displayDate: "2 december 2026",
   kind: "practical-ai-guide",
@@ -52,13 +52,13 @@ export const measurementReportInsightNl: Insight = {
       ],
     },
     {
-      heading: "Gebruik vijf duidelijk fictieve bronregels",
+      heading: "Gebruik vijf bronregels als oefenmateriaal",
       paragraphs: [
-        "De volgende meetgegevens en documenten zijn volledig fictief. Zij beschrijven geen klant, uitgevoerde opdracht of gemeten resultaat van MelonCactus. Rapport MR-FICT-001, revisie B, bevat vijf kenmerken. Er zijn geen toleranties, meetonzekerheden of conformiteitsuitslagen vastgesteld. De tabel dient om de overdracht van brongegevens te toetsen.",
-        "Een tweede fictieve kopie, revisie C, noemt voor M-05 de waarde 8,04 mm. Welke versie geldig is, is in dit oefendossier nog niet bevestigd. Beide bronwaarden blijven zichtbaar totdat de documenteigenaar uitsluitsel geeft. De proef beoordeelt daarmee ook hoe de werkwijze met een bronconflict omgaat.",
+        "Het oefenrapport MR-FICT-001, revisie B, bevat vijf kenmerken met voorbeeldwaarden. Er zijn geen toleranties, meetonzekerheden of conformiteitsuitslagen vastgesteld. De tabel dient om de overdracht van brongegevens te toetsen.",
+        "Een tweede oefenkopie, revisie C, noemt voor M-05 de waarde 8,04 mm. Welke versie geldig is, is in dit oefendossier nog niet bevestigd. Beide bronwaarden blijven zichtbaar totdat de documenteigenaar uitsluitsel geeft. De proef beoordeelt daarmee ook hoe de werkwijze met een bronconflict omgaat.",
       ],
       table: {
-        caption: "Fictieve bronwaarden uit MR-FICT-001, revisie B",
+        caption: "Voorbeeldwaarden uit oefenrapport MR-FICT-001, revisie B",
         headers: ["Kenmerk-ID", "Oorspronkelijke waarde", "Eenheid", "Bronlocatie", "Rapport en revisie"],
         rows: [
           ["M-01", "12,05", "mm", "p. 1, tabel 1, rij 1", "MR-FICT-001 · B"],
@@ -72,10 +72,10 @@ export const measurementReportInsightNl: Insight = {
     {
       heading: "Maak de mogelijke fouten zichtbaar",
       paragraphs: [
-        "Onderstaande conceptregels zijn bewust fout samengesteld voor de oefening. Zij zijn geen uitvoer van een geteste AI-toepassing. Gebruik ze om af te spreken wat de controle moet vinden. Laat medewerkers daarna met dezelfde bronset een handmatig overzicht en een AI-ondersteund overzicht voorbereiden.",
+        "Het oefenblad bevat bewust aangebrachte fouten om de controle te ontwerpen. Gebruik ze om af te spreken wat de controle moet vinden. Laat medewerkers daarna met dezelfde bronset een handmatig overzicht en een AI-ondersteund overzicht voorbereiden.",
       ],
       table: {
-        caption: "Bewust aangebrachte fouten in een fictief conceptoverzicht",
+        caption: "Bewust aangebrachte fouten in het oefenoverzicht",
         headers: ["Kenmerk", "Conceptregel", "Te signaleren punt", "Vervolg"],
         rows: [
           ["M-01", "12,50 mm", "Getalswaarde wijkt af van 12,05", "Herstel met de oorspronkelijke bronregel"],
@@ -90,7 +90,7 @@ export const measurementReportInsightNl: Insight = {
       heading: "Vergelijk beide werkwijzen met dezelfde meetlat",
       paragraphs: [
         "Spreek vooraf af welke bronset, toegangsrechten en gewenste velden gelden. Maak een gecontroleerd referentieblad en houd dat buiten de invoer waarmee u de extractie probeert. Voer de handmatige en AI-ondersteunde ronde op dezelfde gegevens uit. Wissel waar mogelijk de volgorde of beoordelaar, zodat herkenning van de oefening de vergelijking minder beïnvloedt.",
-        "Registreer per ronde hoeveel bronregels zijn bekeken, hoeveel afwijkingen vóór correctie aanwezig zijn en welke daarna overblijven. Eén regel kan meerdere fouten bevatten. Houd aantallen per foutcategorie en het aantal getroffen regels daarom afzonderlijk bij. Met vijf fictieve regels onderzoekt u vooral of de werkwijze uitvoerbaar is.",
+        "Registreer per ronde hoeveel bronregels zijn bekeken, hoeveel afwijkingen vóór correctie aanwezig zijn en welke daarna overblijven. Eén regel kan meerdere fouten bevatten. Houd aantallen per foutcategorie en het aantal getroffen regels daarom afzonderlijk bij. Met vijf oefenregels onderzoekt u vooral of de werkwijze uitvoerbaar is.",
         { text: "Het vrijwillige NIST-profiel voor generatieve AI adviseert onder meer bronnen en verwijzingen in uitvoer te verifiëren en waarschuwt tegen brede prestatieconclusies uit smalle beoordelingen. Dat ondersteunt een afgebakende proef met zichtbare beperkingen. Resultaten voor uw eigen documenten moeten uit de eigen controle komen.", sourceIds: ["nist-generative-ai-profile"] },
       ],
       table: {

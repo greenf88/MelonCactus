@@ -13,14 +13,14 @@ const canonical = "https://meloncactus.com" + path;
 
 describe("Nederlandse meetrapportproef", () => {
   it("houdt bronwaarden, eenheden en versies gekoppeld en fouten expliciet fictief", () => {
-    const source = article.sections.find((section) => section.table?.caption.startsWith("Fictieve bronwaarden"))?.table;
+    const source = article.sections.find((section) => section.table?.caption.startsWith("Voorbeeldwaarden uit oefenrapport"))?.table;
     expect(source?.rows).toHaveLength(5);
     expect(source?.rows[0]).toEqual(["M-01", "12,05", "mm", "p. 1, tabel 1, rij 1", "MR-FICT-001 · B"]);
     expect(source?.rows[2]).toEqual(["M-03", "35,2", "°C", "p. 1, tabel 1, rij 3", "MR-FICT-001 · B"]);
     expect(source?.rows[3][1]).toBe("— (niet ingevuld)");
     const text = JSON.stringify(article.sections);
-    expect(text).toContain("volledig fictief");
-    expect(text).toContain("bewust fout samengesteld");
+    expect(text).toContain("met voorbeeldwaarden");
+    expect(text).toContain("bewust aangebrachte fouten");
     expect(text).toContain("Welke versie geldig is");
     expect(text).toContain("Een onopgeloste afwijking houdt de betreffende overdracht tegen.");
     expect(text).toContain("vergelijk ze dan met vaste regels");

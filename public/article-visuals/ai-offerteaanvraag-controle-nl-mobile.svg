@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-labelledby="title desc">
   <title id="title">Vijf bronvelden vóór calculatie</title>
-  <desc id="desc">Mobiel overzicht van vijf te controleren velden in een fictieve technische offerteaanvraag en de menselijke beslissing door de calculator.</desc>
+  <desc id="desc">Mobiel overzicht van vijf te controleren velden in een technische voorbeeldaanvraag en de menselijke beslissing door de calculator.</desc>
   <rect width="760" height="1100" rx="34" fill="#F7F6EE"/>
   <text x="44" y="62" fill="#173D2D" font-family="Arial, sans-serif" font-size="29" font-weight="700">Vijf velden vóór calculatie</text>
   <text x="44" y="98" fill="#4C5852" font-family="Arial, sans-serif" font-size="18">Bron zichtbaar · ontbrekend blijft ontbrekend</text>
 
   <g font-family="Arial, sans-serif">
     <rect x="44" y="132" width="672" height="126" rx="22" fill="#173D2D"/>
-    <text x="76" y="174" fill="#FFFFFF" font-size="24" font-weight="700">Fictieve aanvraag</text>
+    <text x="76" y="174" fill="#FFFFFF" font-size="24" font-weight="700">Voorbeeldaanvraag</text>
     <text x="76" y="208" fill="#DCE5DC" font-size="21">E-mail · tekening · spreadsheet</text>
     <text x="76" y="236" fill="#EEE9BE" font-size="18" font-weight="700">Geen live mailbox in de eerste proef</text>
 

@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
   <title id="title">Vijf bronvelden vóór calculatie</title>
-  <desc id="desc">Een fictieve technische aanvraag wordt gecontroleerd op onderdeel, hoeveelheid, materiaal, tekening en gewenste datum. Ontbrekende informatie blijft zichtbaar en de calculator beslist.</desc>
+  <desc id="desc">Een technische voorbeeldaanvraag wordt gecontroleerd op onderdeel, hoeveelheid, materiaal, tekening en gewenste datum. Ontbrekende informatie blijft zichtbaar en de calculator beslist.</desc>
   <rect width="1200" height="760" rx="36" fill="#F7F6EE"/>
   <text x="62" y="70" fill="#173D2D" font-family="Arial, sans-serif" font-size="31" font-weight="700">Vijf bronvelden vóór calculatie</text>
   <text x="62" y="108" fill="#4C5852" font-family="Arial, sans-serif" font-size="19">AI ordent alleen wat in bericht en bijlagen staat. De calculator behandelt ontbrekend en tegenstrijdig.</text>
 
   <g font-family="Arial, sans-serif">
     <rect x="62" y="150" width="276" height="480" rx="28" fill="#173D2D"/>
-    <text x="92" y="198" fill="#FFFFFF" font-size="21" font-weight="700">FICTIEVE AANVRAAG</text>
+    <text x="92" y="198" fill="#FFFFFF" font-size="18" font-weight="700">VOORBEELDAANVRAAG</text>
     <rect x="92" y="228" width="216" height="70" rx="16" fill="#FFFFFF"/>
     <text x="112" y="258" fill="#18201D" font-size="17" font-weight="700">E-mail</text>
     <text x="112" y="282" fill="#4C5852" font-size="15">vraag en gewenste datum</text>

@@ -18,7 +18,7 @@ export const practicalAiNetherlands = {
       "Is een kleine proef zinvol voordat we verder investeren?",
     ],
     examplesTitle: "Van brede ambitie naar één toetsbare toepassing.",
-    examplesIntro: "De voorbeelden hieronder zijn mogelijke toepassingen, geen gerealiseerde klantresultaten. De geschiktheid hangt af van uw proces, gegevens, software en de gevolgen van een fout.",
+    examplesIntro: "Verken mogelijke toepassingen voor een taak in uw bedrijf. De geschiktheid hangt af van uw proces, gegevens, software en de gevolgen van een fout.",
     examples: [
       ["Informatie terugvinden", "Verspreide informatie ordenen en een medewerker helpen relevante passages terug te vinden, met herleidbare bronverwijzingen."],
       ["Documentstromen", "Inkomende documenten classificeren en gegevens klaarzetten voor controle en verdere verwerking."],
@@ -85,7 +85,7 @@ export const practicalAiNetherlands = {
       "Would a small trial make sense before investing further?",
     ],
     examplesTitle: "Turn a broad ambition into one testable use case.",
-    examplesIntro: "The examples below are possible applications, not completed client results. Suitability depends on your process, data, software and the consequences of an error.",
+    examplesIntro: "Explore possible applications for a task in your business. Suitability depends on your process, data, software and the consequences of an error.",
     examples: [
       ["Finding information", "Organise dispersed information and help an employee retrieve relevant passages with traceable source references."],
       ["Document flows", "Classify incoming documents and prepare selected data for review and further processing."],

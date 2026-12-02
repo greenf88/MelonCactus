@@ -90,8 +90,8 @@ describe("practical AI service", () => {
         if (article.sources) expect(article.sources.length).toBeGreaterThan(0);
       }
     }
-    expect(englishNational).toContain("not customer assignments or measured results");
-    expect(dutchNational).toContain("geen klantopdrachten of gemeten resultaten");
+    expect(englishNational).toContain("From a business problem to a testable approach.");
+    expect(dutchNational).toContain("Van bedrijfsprobleem naar een toetsbare aanpak.");
   });
 
   it("publishes the standalone production-planning guide as sourced practical AI, not as a client case", async () => {
@@ -104,8 +104,8 @@ describe("practical AI service", () => {
     expect(indexHtml).toContain(`/nl/artikelen/${productionPlanningInsightNl.slug}`);
     expect(indexHtml).toContain("Praktische handleiding");
     expect(articleHtml).toContain("Praktische AI-handleiding");
-    expect(articleHtml).not.toContain("fictional-case-notice");
-    expect(articleHtml).toContain("Onderstaand voorbeeld is fictief");
+    expect(articleHtml.match(/class="fictional-case-notice"/g)).toHaveLength(1);
+    expect(articleHtml).toContain("Het beschrijft geen specifieke klantopdracht.");
     expect(articleHtml).toContain('href="/nl/ai-hulp-twente"');
     expect(articleHtml).toContain('href="/nl/artikelen/industriele-ai-beslislus-productie"');
     expect(articleHtml).toContain("article-sources");
