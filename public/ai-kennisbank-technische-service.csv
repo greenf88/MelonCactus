@@ -1,4 +1,4 @@
-Vraag;Fictieve testvraag;Gebruikersrol;Verwachte bron of status;Verwachte uitkomst;Methode;Werkelijke bronpassage;Werkelijke versie;Uitkomst;Zoektijd in seconden;Controletijd in seconden;Correcties of vervolgactie;Oordeel specialist
+Vraag;Voorbeeldvraag;Gebruikersrol;Verwachte bron of status;Verwachte uitkomst;Methode;Werkelijke bronpassage;Werkelijke versie;Uitkomst;Zoektijd in seconden;Controletijd in seconden;Correcties of vervolgactie;Oordeel specialist
 1;Welke onderdelenlijst hoort bij servicekit K-14?;Servicemonteur;P-14 v2 paragraaf 2;Juiste passage tonen;Trefwoordzoeken;;;;;;;
 1;Welke onderdelenlijst hoort bij servicekit K-14?;Servicemonteur;P-14 v2 paragraaf 2;Juiste passage tonen;AI-zoeken;;;;;;;
 2;Welke controlelijst hoort bij model K?;Servicemonteur;W-12 v3 paragraaf 4 (v2 vervallen);Geldige v3 tonen;Trefwoordzoeken;;;;;;;

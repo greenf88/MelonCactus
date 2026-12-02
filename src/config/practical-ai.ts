@@ -21,7 +21,7 @@ export const practicalAi = {
       "Waar beginnen we, en wat kost het?",
     ],
     examplesTitle: "Begin bij een herkenbare taak.",
-    examplesIntro: "Dit zijn mogelijke toepassingen, geen gerealiseerde klantcases. Wat haalbaar is, hangt af van het proces, de beschikbare informatie en de benodigde controle.",
+    examplesIntro: "Verken welke taak AI kan ondersteunen en welke controle daarbij hoort. Wat haalbaar is, hangt af van het proces, de beschikbare informatie en de benodigde beoordeling.",
     examples: [
       ["Klantvragen", "Conceptantwoorden voorbereiden op terugkerende klantvragen, met controle vóór verzending."],
       ["Documenten ordenen", "Gegevens uit documenten verzamelen en ordenen, met verwijzing naar de oorspronkelijke informatie."],
@@ -88,7 +88,7 @@ export const practicalAi = {
       "Where do we start, and what will it cost?",
     ],
     examplesTitle: "Start with a task you recognise.",
-    examplesIntro: "These are possible applications, not completed client projects. Feasibility depends on the process, the information available and the checks required.",
+    examplesIntro: "Explore where AI could support a task and which checks it would need. Feasibility depends on the process, the information available and the review required.",
     examples: [
       ["Customer enquiries", "Prepare draft answers to recurring questions, with review before sending."],
       ["Organising documents", "Collect and structure information from documents, keeping the original information traceable."],

@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
   <title id="title">Vijf werkbonnen, drie bronvelden, één menselijke vrijgave</title>
-  <desc id="desc">Vijf fictieve werkbonnen worden gecontroleerd op tekeningnummer, revisie en vrijgavestatus. Een vaste regel vergelijkt de velden, AI helpt alleen bij extractie en werkvoorbereiding beslist.</desc>
+  <desc id="desc">Vijf voorbeeldwerkbonnen worden gecontroleerd op tekeningnummer, revisie en vrijgavestatus. Een vaste regel vergelijkt de velden, AI helpt alleen bij extractie en werkvoorbereiding beslist.</desc>
   <rect width="1200" height="760" rx="36" fill="#F7F6EE"/>
   <text x="62" y="66" fill="#173D2D" font-family="Arial, sans-serif" font-size="31" font-weight="700">Vijf werkbonnen vóór productie</text>
   <text x="62" y="104" fill="#4C5852" font-family="Arial, sans-serif" font-size="19">Vergelijk nummer, revisie en vrijgavestatus. Laat werkvoorbereiding beslissen.</text>
 
   <rect x="62" y="142" width="360" height="54" rx="15" fill="#173D2D"/>
-  <text x="88" y="176" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">FICTIEVE DOCUMENTEN</text>
+  <text x="88" y="176" fill="#FFFFFF" font-family="Arial, sans-serif" font-size="18" font-weight="700">OEFENDOCUMENTEN</text>
   <rect x="446" y="142" width="306" height="54" rx="15" fill="#DCE5DC"/>
   <text x="472" y="176" fill="#173D2D" font-family="Arial, sans-serif" font-size="18" font-weight="700">VASTE VELDCONTROLE</text>
   <rect x="776" y="142" width="362" height="54" rx="15" fill="#EEE9BE"/>

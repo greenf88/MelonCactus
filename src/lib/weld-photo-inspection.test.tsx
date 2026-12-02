@@ -14,8 +14,8 @@ describe("zelfstandige handleiding voor een lasnaadfotoproef", () => {
   it("houdt het fictieve voorbeeld en de bewijsgrenzen zichtbaar", () => {
     expect(weldPhotoInspectionInsightNl.sources?.every((source) => source.accessed === "2026-11-13")).toBe(true);
     const copy = JSON.stringify(weldPhotoInspectionInsightNl.sections);
-    expect(copy).toContain("volledig fictief");
-    expect(copy).toContain("geen klant, uitgevoerde opdracht of gemeten resultaat");
+    expect(copy).toContain("Voor dit werkvoorbeeld veronderstellen we");
+    expect(copy).toContain("Een proef zou kunnen toetsen");
     expect(copy).toContain("Geen automatische vrijgave");
     expect(copy).not.toMatch(/bewezen besparing|gegarandeerd|klantresultaat/i);
     const cited = new Set(weldPhotoInspectionInsightNl.sections.flatMap((section) => section.paragraphs ?? [])
@@ -40,7 +40,7 @@ describe("zelfstandige handleiding voor een lasnaadfotoproef", () => {
       params: Promise.resolve({ slug: weldPhotoInspectionInsightNl.slug }),
     }));
     expect(indexHtml).toContain("AI bij lasnaadinspectie: test eerst één type lasnaad");
-    expect(articleHtml).toContain("Fictief proefblad vóór de eerste modelvergelijking");
+    expect(articleHtml).toContain("Oefenblad vóór de eerste modelvergelijking");
     expect(articleHtml).toContain("Uitleg van de lasnaadfotoproef in tekst");
     expect(articleHtml).toContain("/article-visuals/ai-lasnaadinspectie-proef-nl.svg");
     const articleSchema = [...articleHtml.matchAll(/<script type="application\/ld\+json">(.*?)<\/script>/g)]

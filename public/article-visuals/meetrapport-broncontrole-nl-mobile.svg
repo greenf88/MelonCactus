@@ -1,9 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-labelledby="title desc">
-  <title id="title">Fictieve meetregel met gekoppelde brongegevens</title>
+  <title id="title">Voorbeeldmeetregel met gekoppelde brongegevens</title>
   <desc id="desc">M-01 bevat 12,05 mm uit MR-FICT-001, revisie B, p. 1, tabel 1, rij 1. Vaste controles vergelijken waarde, eenheid, bronlocatie en versie. Een medewerker beoordeelt de overdracht. Een ontbrekende waarde of versieconflict blijft open.</desc>
   <rect width="760" height="1100" fill="#F7F5EE"/>
   <g font-family="Arial, sans-serif">
-    <text x="40" y="52" fill="#173D2D" font-size="28" font-weight="700">FICTIEF MEETRAPPORT</text>
+    <text x="40" y="52" fill="#173D2D" font-size="28" font-weight="700">VOORBEELDMEETRAPPORT</text>
     <text x="40" y="111" fill="#18201D" font-family="Georgia, serif" font-size="43">De bron blijft bij de waarde</text>
     <rect x="40" y="152" width="680" height="247" rx="20" fill="#173D2D"/>
     <text x="68" y="196" fill="#DCE5DC" font-size="28" font-weight="700">BRONREGEL M-01</text>

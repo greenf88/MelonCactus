@@ -16,14 +16,14 @@ describe("bijgewerkte intakecontrole vóór calculatie", () => {
   it("bewaart publicatiedatum en markeert de inhoudelijke actualisatie", () => {
     expect(article.kind).toBe("fictional-ai-case");
     expect(article.date).toBe("2026-10-17");
-    expect(article.modifiedDate).toBe("2026-11-23");
-    expect(article.displayModifiedDate).toBe("23 november 2026");
+    expect(article.modifiedDate).toBe("2026-12-02");
+    expect(article.displayModifiedDate).toBe("2 december 2026");
   });
 
   it("houdt vijf fictieve aanvragen, bronvelden en menselijke beslisgrenzen zichtbaar", () => {
     const copy = JSON.stringify(article.sections);
-    expect(copy).toContain("volledig fictief");
-    expect(copy).toContain("geen MelonCactus-klant, uitgevoerde opdracht of gemeten resultaat");
+    expect(copy).toContain("Het oefenblad gebruikt vijf voorbeeldaanvragen");
+    expect(copy).toContain("Leg vóór de proef per aanvraag vast");
     for (const request of ["OA-01", "OA-02", "OA-03", "OA-04", "OA-05"]) expect(copy).toContain(request);
     for (const field of ["Onderdeel", "Hoeveelheid", "Materiaal", "Tekening of bron", "Gewenste datum"]) expect(copy).toContain(field);
     expect(copy).toContain("berekent geen prijs");
@@ -54,13 +54,13 @@ describe("bijgewerkte intakecontrole vóór calculatie", () => {
     });
     const sitemapEntry = sitemap().find((item) => item.url === alternates.canonical);
     expect(sitemapEntry?.alternates?.languages).toEqual(alternates.languages);
-    expect(sitemapEntry?.lastModified).toEqual(new Date("2026-11-23"));
+    expect(sitemapEntry?.lastModified).toEqual(new Date("2026-12-02"));
     const metadata = await generateMetadata({ params: Promise.resolve({ slug: article.slug }) });
     expect(metadata.alternates).toEqual(alternates);
     expect(metadata.openGraph).toMatchObject({
       type: "article",
       publishedTime: "2026-10-17",
-      modifiedTime: "2026-11-23",
+      modifiedTime: "2026-12-02",
     });
   });
 
@@ -69,8 +69,8 @@ describe("bijgewerkte intakecontrole vóór calculatie", () => {
     const articleHtml = renderToStaticMarkup(await DutchInsightPage({
       params: Promise.resolve({ slug: article.slug }),
     }));
-    expect(indexHtml).toContain("technische aanvragen controleren vóór calculatie");
-    expect(articleHtml).toContain("Fictief proefblad met vijf technische aanvragen");
+    expect(indexHtml).toContain("AI voor offerteaanvragen: controle vóór calculatie");
+    expect(articleHtml).toContain("Oefenblad met vijf technische aanvragen");
     expect(articleHtml).toContain("Uitleg van de intakecontrole in tekst");
     expect(articleHtml).toContain("/article-visuals/ai-offerteaanvraag-controle-nl.svg");
     expect(articleHtml).toContain('href="/nl/ai-hulp-twente"');
@@ -78,7 +78,7 @@ describe("bijgewerkte intakecontrole vóór calculatie", () => {
       .map((match) => JSON.parse(match[1]) as { "@type": string; citation?: string[]; dateModified?: string })
       .find((schema) => schema["@type"] === "Article");
     expect(articleSchema?.citation).toEqual(article.sources?.map((source) => source.url));
-    expect(articleSchema?.dateModified).toBe("2026-11-23");
+    expect(articleSchema?.dateModified).toBe("2026-12-02");
   });
 
   it("meet het bekende artikelpad zonder query of fragment", () => {

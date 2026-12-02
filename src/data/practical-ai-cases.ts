@@ -11,7 +11,7 @@ const serviceRequestIntakeVisualNl: ArticleVisual = {
   mobileHeight: 1100,
   src: "/article-visuals/ai-offerteaanvraag-controle-nl.svg",
   mobileSrc: "/article-visuals/ai-offerteaanvraag-controle-nl-mobile.svg",
-  alt: "Besliskader voor vijf fictieve technische offerteaanvragen: vaste controle van onderdeel, hoeveelheid, materiaal, tekening en gewenste datum, waarna een calculator ontbrekende informatie beoordeelt.",
+  alt: "Besliskader voor vijf voorbeeldaanvragen: vaste controle van onderdeel, hoeveelheid, materiaal, tekening en gewenste datum, waarna een calculator ontbrekende informatie beoordeelt.",
   title: "Vijf bronvelden vóór de calculator aan een offerte begint",
   caption: "Laat een regel of AI-extractie alleen vastleggen wat werkelijk in de aanvraag staat. Ontbrekende informatie blijft zichtbaar en de calculator beslist of calculatie kan starten of dat een gerichte vraag nodig is.",
   explanationLabel: "Uitleg van de intakecontrole in tekst",
@@ -27,15 +27,17 @@ export const practicalAiCasesEn: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictional-ai-case-internal-knowledge-search",
-    title: "Fictional AI Case: Finding Technical Knowledge Without Guessing",
-    description: "How a fictional technical service company could test an internal AI knowledge search while keeping sources, document versions and human review visible.",
+    title: "AI for Technical Service: Find Answers With Traceable Sources",
+    description: "Help employees find approved technical information. This example application combines AI search, visible source passages, document versions and specialist review.",
     date: publicationDate,
     displayDate: "17 October 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 December 2026",
     sections: [
       {
-        heading: "The fictional situation: knowledge spread across documents",
+        heading: "When technical knowledge is spread across documents",
         paragraphs: [
-          "A fictional technical service company has manuals, work instructions, supplier bulletins and project notes stored in several folders. Experienced employees usually know where to look, but newer colleagues may spend too long searching or rely on an old document. Management wants practical AI help, but does not want a chatbot that invents an answer and presents it as policy.",
+          "Finding the right maintenance instruction can take longer than the question itself. Manuals, work instructions, supplier bulletins and project notes may sit in separate folders, with several versions in circulation. An internal AI search could help a technical service team locate the relevant passage, provided each answer points to an approved source that the employee can check.",
           "The decision is deliberately narrow: can an internal AI search workflow help employees locate the right passage faster while leaving interpretation and action with the employee? This is a knowledge-retrieval question, not a promise that AI can replace technical judgement.",
         ],
       },
@@ -70,7 +72,7 @@ export const practicalAiCasesEn: readonly Insight[] = [
         heading: "A sensible outcome is evidence for a decision",
         paragraphs: [
           "The trial succeeds if employees can find traceable information for the agreed question set and understand when they must return to the original document or an expert. It may also show that better folder structure, metadata or ordinary search solves most of the problem.",
-          "Only after that evidence would the fictional company decide whether to expand the document set or connect the workflow to another system. That is a practical route to AI knowledge management for an SME: one bounded use case, visible sources and no hidden transfer of responsibility.",
+          "The team could use that evidence to decide whether to expand the document set or connect the workflow to another system. A practical route to AI knowledge management starts with one bounded question, visible sources and clear responsibility for each decision.",
         ],
       },
     ],
@@ -78,16 +80,18 @@ export const practicalAiCasesEn: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictional-ai-case-tender-document-review",
-    title: "Fictional AI Case: Comparing Tender Documents With Human Review",
-    description: "A fictional installation company explores AI document comparison for tender requirements, changes and unanswered questions without automating commercial commitments.",
+    title: "AI for Tender Documents: Compare Requirements and Changes",
+    description: "Prepare a traceable comparison of tender requirements and revisions. See how AI could organise the evidence for technical and commercial review.",
     date: publicationDate,
     displayDate: "17 October 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 December 2026",
     sections: [
       {
-        heading: "The fictional situation: important requirements in many files",
+        heading: "Keep revised requirements visible in the final proposal",
         paragraphs: [
-          "A fictional installation company receives a tender package containing specifications, appendices, planning conditions and later clarifications. Different employees review different files. The risk is not only missed text; a revised requirement may be noticed by one person but not reflected in the final proposal.",
-          "The company asks whether AI can support tender document review. The responsible question is not whether AI can write and submit a bid. It is whether a controlled workflow can help identify requirements, versions and possible conflicts so that commercial and technical specialists can review them.",
+          "A tender package can spread one requirement across specifications, appendices and later clarifications. When different employees review different files, a change may be noticed without reaching the final proposal. AI-assisted document comparison could bring candidate requirements and revisions into one review matrix, with a link back to each original passage.",
+          "This approach is intended to give technical and commercial specialists a consistent starting point. Reviewers would check completeness, resolve conflicts and approve the consequences for scope, price and submission before the matrix is used.",
         ],
       },
       {
@@ -106,7 +110,7 @@ export const practicalAiCasesEn: readonly Insight[] = [
       {
         heading: "Use a small test before connecting systems",
         paragraphs: [
-          "The fictional company could begin with a manual upload and export rather than an immediate integration with document management or estimating software. This keeps the first AI automation trial inspectable. It also shows whether the team can define a consistent requirement taxonomy before investing in a connection.",
+          "A team could begin with a manual upload and export before integrating document management or estimating software. This keeps the first AI automation trial inspectable. It also shows whether the team can define a consistent requirement taxonomy before investing in a connection.",
           "Test cases should include scanned pages, a withdrawn appendix and a clarification that changes an earlier requirement. If the workflow cannot make those boundaries clear, the appropriate outcome may be a narrower use case or no implementation.",
         ],
       },
@@ -121,7 +125,7 @@ export const practicalAiCasesEn: readonly Insight[] = [
         heading: "Measure completeness and review quality, not impressive prose",
         paragraphs: [
           "A sensible evaluation checks whether reviewers can trace every proposed requirement, find missed changes and resolve exceptions. Time may matter, but speed alone is not a safe success measure for a tender workflow.",
-          "The fictional case illustrates a restrained form of AI automation for SMEs: AI prepares a structured comparison, while people remain responsible for interpretation, pricing and submission. The best next step might be a reusable review template rather than a fully automated bid process.",
+          "In this example application, AI would prepare a structured comparison while people remain responsible for interpretation, pricing and submission. The next step could be a reusable review template or a bounded integration, depending on what the trial establishes.",
         ],
       },
     ],
@@ -129,16 +133,18 @@ export const practicalAiCasesEn: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictional-ai-case-meeting-follow-up",
-    title: "Fictional AI Case: Turning Meetings Into Reviewed Follow-Up",
-    description: "How a fictional industrial maintenance team could test AI meeting notes, action points and follow-up while preserving consent, context and ownership.",
+    title: "AI Meeting Notes: From Conversation to a Reviewed Action List",
+    description: "Turn an authorised transcript into draft decisions and actions. This practical example sets out source checks, named owners and approval before follow-up.",
     date: publicationDate,
     displayDate: "17 October 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 December 2026",
     sections: [
       {
-        heading: "The fictional situation: decisions disappear into separate notes",
+        heading: "Give decisions and actions a shared place after a meeting",
         paragraphs: [
-          "A fictional industrial maintenance provider holds customer calls, planning meetings and toolbox discussions throughout the week. Actions are sometimes written in personal notes, sometimes added to the planning tool and sometimes remembered only by the people present. The company is considering AI meeting notes to make follow-up more consistent.",
-          "The objective is not to record every conversation by default. It is to test whether an authorised transcript from a defined meeting type can be converted into a draft summary and action list that a participant reviews before anything is shared or entered into another system.",
+          "After a customer call or maintenance planning meeting, actions can end up in personal notes, a planning tool or someone's memory. An AI-assisted draft could bring decisions, owners, dates and open questions together. A participant would then check the draft against the authorised transcript before sharing it or updating another system.",
+          "The intended outcome is more consistent follow-up for one agreed meeting type. The trial would test whether actions retain their original meaning, whether responsibilities are clear and how much review work remains. Recording arrangements and the information that may be captured must be agreed first.",
         ],
       },
       {
@@ -157,7 +163,7 @@ export const practicalAiCasesEn: readonly Insight[] = [
       {
         heading: "A practical AI workday can expose the exceptions",
         paragraphs: [
-          "A workday could compare several fictional or sanitised transcripts. The team would examine speaker confusion, technical terms, incomplete decisions and moments where an action depends on information outside the meeting. This produces a realistic error list before any automated follow-up is considered.",
+          "A workday could compare prepared sample transcripts or sanitised material. The team would examine speaker confusion, technical terms, incomplete decisions and moments where an action depends on information outside the meeting. This could produce a useful error list before any automated follow-up is considered.",
           "The first workflow might generate only a draft in a controlled folder. A later connection to a CRM or planning system should be a separate decision, because creating records changes the operational impact of an error.",
         ],
       },
@@ -171,7 +177,7 @@ export const practicalAiCasesEn: readonly Insight[] = [
       {
         heading: "The test should improve accountability, not create more messages",
         paragraphs: [
-          "The fictional team would judge the trial by the correctness and traceability of actions, the effort needed for review and whether employees know which version is authoritative. More summaries are not automatically better follow-up.",
+          "The team would judge the trial by the correctness and traceability of actions, the effort needed for review and whether employees know which version is authoritative. More summaries are not automatically better follow-up.",
           "If the approach works, a next step could cover another meeting type or a carefully controlled export. If it does not, a simpler meeting template may be the better solution. Practical AI guidance should make that option visible as well.",
         ],
       },
@@ -180,16 +186,18 @@ export const practicalAiCasesEn: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictional-ai-case-service-request-intake",
-    title: "Fictional AI Case: Structuring Customer Requests Before Work Starts",
-    description: "A fictional technical wholesaler tests AI-supported customer intake to organise requests, attachments and missing information without sending automatic promises.",
+    title: "AI for Customer Requests: Prepare Information for Review",
+    description: "Organise requests, attachments and missing information into an internal draft. Explore an AI-supported intake with employee approval of the next step.",
     date: publicationDate,
     displayDate: "17 October 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 December 2026",
     sections: [
       {
-        heading: "The fictional situation: every request arrives differently",
+        heading: "Prepare a consistent intake from different request formats",
         paragraphs: [
-          "A fictional technical wholesaler receives customer requests by email with product descriptions, photographs, spreadsheets and delivery questions. Employees first determine what the customer is asking, whether enough information is present and which colleague should review it. The variety makes a rigid form difficult, but completely manual intake creates retyping and inconsistent handovers.",
-          "The company wants to explore AI automation for customer requests. The bounded goal is to prepare a structured internal intake and identify missing information. The workflow must not select a product, set a price or promise a delivery date without authorised review.",
+          "Customer requests arrive as short emails, photographs, spreadsheets and delivery questions. Before work starts, an employee needs to establish what is being requested, which information is missing and who should review it. AI-assisted extraction could organise those different formats into a consistent internal draft, with the original message and attachments alongside it.",
+          "The intended outcome is a traceable starting point for the employee. A small trial would check missing fields, conflicting information and routing to the right reviewer. Product choices, prices, delivery commitments and external replies would remain subject to authorised review.",
         ],
       },
       {
@@ -208,14 +216,14 @@ export const practicalAiCasesEn: readonly Insight[] = [
       {
         heading: "Test with representative variation",
         paragraphs: [
-          "The fictional company could create a test set covering a clear request, an incomplete message, an unusual file type and a request containing several products. Employees would define which errors are tolerable and which require the workflow to stop.",
+          "A team could create a test set covering a clear request, an incomplete message, an unusual file type and a request containing several products. Employees would define which errors are tolerable and which require the workflow to stop.",
           "Starting without a live mailbox connection keeps the experiment contained. If the structured draft proves useful, a later phase could examine safe intake from a shared mailbox and controlled transfer into the existing system.",
         ],
       },
       {
         heading: "Customer information requires deliberate handling",
         paragraphs: [
-          "Requests may contain names, contact details and commercially sensitive files. Before live data is used, the company needs suitable access, processing and retention arrangements. Fictitious examples are enough to design the fields and review steps during the first workshop.",
+          "Requests may contain names, contact details and commercially sensitive files. Before live data is used, the company needs suitable access, processing and retention arrangements. Prepared sample data can be used to design the fields and review steps during the first workshop.",
           "Automatic replies also require caution. A polite message can still create an expectation or disclose information to the wrong recipient. The first version should therefore prepare an internal draft, not send external communication.",
         ],
       },
@@ -223,7 +231,7 @@ export const practicalAiCasesEn: readonly Insight[] = [
         heading: "A useful pilot makes the next decision easier",
         paragraphs: [
           "The trial should show whether employees receive a more complete, traceable starting point and whether exceptions are sent to the right reviewer. It should also reveal the ongoing work: maintaining categories, handling new document types and checking provider settings.",
-          "This fictional case shows how administrative processes can be automated in stages. For an SME, a reliable internal intake may be more valuable than a broad customer-service agent. The appropriate scope follows from the task, the information and the consequences of a wrong answer.",
+          "This example application sets out a staged approach to administrative automation. For an SME, a reliable internal intake may be a useful first step. The appropriate scope follows from the task, the information and the consequences of a wrong answer.",
         ],
       },
     ],
@@ -234,12 +242,12 @@ export const practicalAiCasesNl: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictieve-ai-case-interne-kennisbank",
-    title: "Een AI-kennisbank voor technische service testen: vijf fictieve vragen",
-    description: "Vergelijk een interne AI-kennisbank met gewoon zoeken. Gebruik vijf fictieve vragen om bronversies, toegangsrechten en correctiewerk te toetsen.",
+    title: "AI-kennisbank voor technische service: van vraag naar bruikbare bron",
+    description: "Vind technische informatie met een herleidbare bron. Vergelijk AI-zoeken met gewoon zoeken op bronversies, toegangsrechten en correctiewerk, met een testblad voor vijf vragen.",
     date: publicationDate,
     displayDate: "17 oktober 2026",
-    modifiedDate: "2026-11-27",
-    displayModifiedDate: "27 november 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 december 2026",
     sources: [articleSources.cbsAiUseByCompanySize2026, articleSources.cbsSmallBusinessIct2026],
     visual: {
       width: 1200,
@@ -261,9 +269,9 @@ export const practicalAiCasesNl: readonly Insight[] = [
     } satisfies ArticleVisual,
     sections: [
       {
-        heading: "De fictieve situatie: kennis verspreid over documenten",
+        heading: "De juiste instructie vinden tussen meerdere documenten",
         paragraphs: [
-          "Een fictief technisch dienstverlenend bedrijf bewaart handleidingen, werkinstructies, leveranciersbulletins en projectnotities in verschillende mappen. Ervaren medewerkers weten meestal waar zij moeten zoeken. Nieuwe collega's zijn langer bezig of gebruiken soms een verouderd document. De directie wil praktische AI-hulp, maar geen chatbot die een antwoord verzint en als beleid presenteert.",
+          "Welke onderhoudsinstructie geldt voor dit onderdeel? Als handleidingen, leveranciersbulletins en projectnotities in verschillende mappen staan, kost het vinden van een geldige passage tijd. Een interne AI-kennisbank kan een technisch serviceteam helpen zoeken, mits ieder antwoord naar een toegestane bron en de juiste documentversie verwijst.",
           "De directie wil weten of medewerkers met een interne AI-kennisbank sneller bij de geldige passage komen én hoeveel controlewerk daarna overblijft. Dat is herkenbaar voor een technisch servicebedrijf in Twente, de Achterhoek of elders in Nederland. De specialist blijft verantwoordelijk voor de interpretatie van de instructie.",
           {
             text: "Het CBS meldde op 26 november 2026 dat volgens voorlopige cijfers 55 procent van de bedrijven met 10 tot 50 werknemers in de onderzochte Nederlandse bedrijfstakken in 2026 AI gebruikte. De tabel omvat meerdere bedrijfstakken. Het cijfer zegt niets over tijdwinst bij technische service of het gebruik in Twente of de Achterhoek. Voor dat besluit telt de uitkomst van uw eigen proef.",
@@ -285,9 +293,9 @@ export const practicalAiCasesNl: readonly Insight[] = [
         ],
       },
       {
-        heading: "Testblad voor vijf fictieve technische vragen",
+        heading: "Testblad voor vijf technische vragen",
         markdown: [
-          "Alle vragen, documentcodes en versies hieronder zijn verzonnen voor de proef. Laat een specialist per testregel vooraf de verwachte passage en uitkomst vastleggen. Neem ook fictieve documenten op met de status vervallen of beperkt toegankelijk, zodat u kunt toetsen of de zoekfunctie die grenzen respecteert.",
+          "Het oefenblad gebruikt voorbeeldvragen, documentcodes en versies. Laat een specialist per testregel vooraf de verwachte passage en uitkomst vastleggen. Neem ook oefendocumenten op met de status vervallen of beperkt toegankelijk, zodat u kunt toetsen of de zoekfunctie die grenzen respecteert.",
           "",
           "1. **Welke onderdelenlijst hoort bij servicekit K-14?** De servicemonteur mag de onderdelenlijst P-14 v2, § 2 openen. Verwacht een verwijzing naar de juiste passage en versie.",
           "2. **Welke controlelijst hoort bij model K?** De servicemonteur mag werkinstructie W-12 v3, § 4 openen. Een archiefkopie bevat v2 en is vervallen. Verwacht een verwijzing naar v3 met herkenbare status.",
@@ -324,16 +332,18 @@ export const practicalAiCasesNl: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictieve-ai-case-aanbestedingsdocumenten-vergelijken",
-    title: "Fictieve AI-case: aanbestedingsdocumenten vergelijken met menselijke controle",
-    description: "Een fictief installatiebedrijf onderzoekt AI voor documentvergelijking, eisen en wijzigingen zonder commerciële toezeggingen te automatiseren.",
+    title: "AI voor aanbestedingsdocumenten: vergelijk eisen en wijzigingen",
+    description: "Bereid een herleidbare vergelijking van aanbestedingseisen en revisies voor. Bekijk hoe AI informatie kan ordenen voor technische en commerciële beoordeling.",
     date: publicationDate,
     displayDate: "17 oktober 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 december 2026",
     sections: [
       {
-        heading: "De fictieve situatie: belangrijke eisen in veel bestanden",
+        heading: "Gewijzigde eisen laten terugkomen in het uiteindelijke voorstel",
         paragraphs: [
-          "Een fictief installatiebedrijf ontvangt een aanbestedingspakket met specificaties, bijlagen, planningsvoorwaarden en latere nota's van inlichtingen. Verschillende medewerkers beoordelen verschillende bestanden. Het risico is niet alleen een gemiste passage: een gewijzigde eis kan bij één medewerker bekend zijn, maar niet in het uiteindelijke voorstel terechtkomen.",
-          "Het bedrijf vraagt of AI aanbestedingsdocumenten kan helpen vergelijken. De verantwoorde vraag is niet of AI zelfstandig een inschrijving kan schrijven en indienen. Het gaat erom of een beheerste werkwijze eisen, versies en mogelijke conflicten kan ordenen voor beoordeling door technische en commerciële specialisten.",
+          "Een aanbesteding verdeelt eisen over specificaties, bijlagen en latere nota's van inlichtingen. Als verschillende medewerkers verschillende bestanden beoordelen, kan een wijziging wel worden opgemerkt maar toch ontbreken in het uiteindelijke voorstel. AI kan mogelijke eisen en revisies in één beoordelingsmatrix bijeenbrengen, met een verwijzing naar iedere oorspronkelijke passage.",
+          "De beoogde uitkomst is een eenduidig vertrekpunt voor technische en commerciële specialisten. Zij controleren volledigheid, lossen tegenstrijdigheden op en beoordelen de gevolgen voor omvang, prijs en indiening voordat de vergelijking wordt gebruikt.",
         ],
       },
       {
@@ -352,7 +362,7 @@ export const practicalAiCasesNl: readonly Insight[] = [
       {
         heading: "Begin met een kleine proef voordat systemen worden gekoppeld",
         paragraphs: [
-          "Het fictieve bedrijf kan beginnen met handmatig uploaden en exporteren, zonder directe koppeling met documentbeheer of calculatiesoftware. Zo blijft de eerste AI-automatiseringsproef controleerbaar. Ook wordt duidelijk of het team een consistente indeling van eisen kan maken voordat in een koppeling wordt geïnvesteerd.",
+          "Een team kan beginnen met handmatig uploaden en exporteren voordat documentbeheer of calculatiesoftware wordt gekoppeld. Zo blijft de eerste AI-automatiseringsproef controleerbaar. Ook wordt duidelijk of het team een consistente indeling van eisen kan maken voordat in een koppeling wordt geïnvesteerd.",
           "Testgevallen bevatten bijvoorbeeld een gescande pagina, een ingetrokken bijlage en een toelichting die een eerdere eis wijzigt. Kan de werkwijze die grenzen niet duidelijk tonen, dan past mogelijk een kleinere toepassing of geen implementatie.",
         ],
       },
@@ -367,7 +377,7 @@ export const practicalAiCasesNl: readonly Insight[] = [
         heading: "Meet volledigheid en beoordelingskwaliteit, geen fraaie tekst",
         paragraphs: [
           "Een verstandige evaluatie kijkt of beoordelaars iedere voorgestelde eis kunnen herleiden, gemiste wijzigingen vinden en uitzonderingen oplossen. Tijd kan relevant zijn, maar snelheid alleen is geen veilige succesmaat voor een aanbestedingsproces.",
-          "Deze fictieve case laat een terughoudende vorm van AI-automatisering voor het mkb zien: AI bereidt een gestructureerde vergelijking voor, terwijl mensen verantwoordelijk blijven voor interpretatie, prijs en indiening. Een herbruikbaar beoordelingssjabloon kan een betere vervolgstap zijn dan een volledig geautomatiseerde inschrijving.",
+          "In deze voorbeeldtoepassing bereidt AI een gestructureerde vergelijking voor. Mensen blijven verantwoordelijk voor interpretatie, prijs en indiening. Afhankelijk van de proef kan de vervolgstap een herbruikbaar beoordelingssjabloon of een afgebakende koppeling zijn.",
         ],
       },
     ],
@@ -375,16 +385,18 @@ export const practicalAiCasesNl: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictieve-ai-case-gespreksverslagen-automatiseren",
-    title: "Fictieve AI-case: van overleg naar gecontroleerde opvolging",
-    description: "Hoe een fictief industrieel onderhoudsteam AI voor gespreksverslagen en actiepunten kan toetsen met toestemming, context en duidelijk eigenaarschap.",
+    title: "AI voor gespreksverslagen: van gesprek naar gecontroleerde actielijst",
+    description: "Zet een toegestaan transcript om in conceptbesluiten en acties. Dit praktijkvoorbeeld werkt brontoetsing, eigenaarschap en goedkeuring vóór opvolging uit.",
     date: publicationDate,
     displayDate: "17 oktober 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 december 2026",
     sections: [
       {
-        heading: "De fictieve situatie: besluiten verdwijnen in losse notities",
+        heading: "Besluiten en acties na het overleg op één plek vastleggen",
         paragraphs: [
-          "Een fictieve industriële onderhoudsdienst voert iedere week klantgesprekken, planningsoverleggen en toolboxmeetings. Acties staan soms in persoonlijke notities, soms in het planningssysteem en soms alleen in het geheugen van aanwezigen. Het bedrijf overweegt AI voor gespreksverslagen om de opvolging consistenter te maken.",
-          "Het doel is niet ieder gesprek standaard opnemen. De proef onderzoekt of een toegestaan transcript van één afgebakend type overleg kan worden omgezet in een conceptsamenvatting en actielijst die een deelnemer controleert voordat informatie wordt gedeeld of in een ander systeem terechtkomt.",
+          "Na een klantgesprek of onderhoudsoverleg staan acties soms in persoonlijke notities, soms in de planning en soms alleen in het geheugen van aanwezigen. Een AI-concept kan besluiten, verantwoordelijken, data en open vragen bijeenbrengen. Een deelnemer controleert het concept vervolgens tegen het toegestane transcript voordat het wordt gedeeld of in een ander systeem terechtkomt.",
+          "De beoogde uitkomst is een consistentere opvolging van één afgesproken type overleg. Een proef toetst of acties hun oorspronkelijke betekenis behouden, verantwoordelijkheden duidelijk zijn en hoeveel controlewerk overblijft. Eerst worden afspraken gemaakt over opname en de informatie die mag worden vastgelegd.",
         ],
       },
       {
@@ -403,7 +415,7 @@ export const practicalAiCasesNl: readonly Insight[] = [
       {
         heading: "Een AI-werkdag maakt uitzonderingen zichtbaar",
         paragraphs: [
-          "Tijdens een praktische AI-werkdag kan het team enkele fictieve of opgeschoonde transcripties vergelijken. Daarbij wordt gelet op verwisselde sprekers, technische termen, onvolledige besluiten en acties die informatie buiten het overleg nodig hebben. Zo ontstaat een realistische foutenlijst voordat automatische opvolging wordt overwogen.",
+          "Tijdens een praktische AI-werkdag kan het team voorbereide oefentranscripties of opgeschoond materiaal vergelijken. Daarbij wordt gelet op verwisselde sprekers, technische termen, onvolledige besluiten en acties die informatie buiten het overleg nodig hebben. Zo kan een bruikbare foutenlijst ontstaan voordat automatische opvolging wordt overwogen.",
           "De eerste werkwijze kan alleen een concept in een beheerde map opleveren. Een latere koppeling met CRM of planning is een afzonderlijk besluit, omdat het aanmaken van registraties de operationele gevolgen van een fout vergroot.",
         ],
       },
@@ -417,7 +429,7 @@ export const practicalAiCasesNl: readonly Insight[] = [
       {
         heading: "De proef moet verantwoordelijkheid verbeteren, niet meer berichten maken",
         paragraphs: [
-          "Het fictieve team beoordeelt de proef op juistheid en herleidbaarheid van acties, benodigde controletijd en duidelijkheid over de gezaghebbende versie. Meer samenvattingen betekenen niet automatisch betere opvolging.",
+          "Het team kan de proef beoordelen op juistheid en herleidbaarheid van acties, benodigde controletijd en duidelijkheid over de gezaghebbende versie. Meer samenvattingen betekenen niet automatisch betere opvolging.",
           "Werkt de aanpak, dan kan een volgend type overleg of een beheerste export worden onderzocht. Werkt zij niet, dan kan een eenvoudiger vergadersjabloon beter zijn. Praktisch AI-advies hoort ook die uitkomst zichtbaar te maken.",
         ],
       },
@@ -426,12 +438,12 @@ export const practicalAiCasesNl: readonly Insight[] = [
   {
     kind: "fictional-ai-case",
     slug: "fictieve-ai-case-klantaanvragen-automatiseren",
-    title: "Fictieve AI-case: technische aanvragen controleren vóór calculatie",
-    description: "Een fictieve technische groothandel test vijf offerteaanvragen op onderdeel, hoeveelheid, materiaal, tekening en gewenste datum, zonder prijs of levertijd te automatiseren.",
+    title: "AI voor offerteaanvragen: controle vóór calculatie",
+    description: "Controleer onderdeel, hoeveelheid, materiaal, tekening en gewenste datum vóór calculatie. Een voorbeeldtoepassing met vijf aanvragen, zichtbare bronnen en menselijke beoordeling.",
     date: publicationDate,
     displayDate: "17 oktober 2026",
-    modifiedDate: "2026-11-23",
-    displayModifiedDate: "23 november 2026",
+    modifiedDate: "2026-12-02",
+    displayModifiedDate: "2 december 2026",
     visual: serviceRequestIntakeVisualNl,
     sources: [
       articleSources.schneiderSpsIndustrialIntelligence2026,
@@ -440,21 +452,21 @@ export const practicalAiCasesNl: readonly Insight[] = [
     ],
     sections: [
       {
-        heading: "De fictieve situatie: calculatie begint met onvolledige informatie",
+        heading: "Voorkom aannames voordat de calculator begint",
         paragraphs: [
-          "Een fictieve technische groothandel ontvangt offerteaanvragen per e-mail met korte omschrijvingen, tekeningen, foto's en spreadsheets. Een calculator moet eerst bepalen welk onderdeel wordt gevraagd, om welke hoeveelheid het gaat, welk materiaal geldt, welke tekening of bron leidend is en tegen welke gewenste datum de klant een antwoord of levering verwacht. Ontbreekt één van die gegevens, dan kan een snelle calculatie op een verkeerde aanname rusten.",
+          "Een offerteaanvraag bevat een tekening en een korte omschrijving, maar geen hoeveelheid. Een andere noemt wel materiaal, maar geen geldende revisie. Voordat een calculator begint, moet duidelijk zijn welk onderdeel, aantal, materiaal, bron en gewenste datum gelden. AI kan tekst en bijlagen helpen ordenen tot een intern controleblad, met de oorspronkelijke bron naast ieder voorgesteld veld.",
           "De beslisvraag blijft bewust klein: kan een interne controle vastleggen wat werkelijk in de aanvraag staat en ontbrekende informatie zichtbaar maken voordat calculatie begint? De werkwijze kiest geen product of materiaal, berekent geen prijs, belooft geen levertijd en verstuurt geen antwoord zonder bevoegde medewerker.",
-          { text: "Schneider Electric kondigde voor SPS 2026 aan operationele en energiegegevens met AI en automatisering te willen verbinden. Dat bedrijfsbericht illustreert de bredere stap van data naar actie, maar bewijst geen resultaat bij een afnemer. Voor deze fictieve intakecase is de relevante controlevraag kleiner: welke bronwaarde ondersteunt iedere volgende handeling, en ziet de medewerker wanneer een waarde ontbreekt of verouderd is?", sourceIds: ["schneider-sps-industrial-intelligence-2026"] },
+          { text: "Schneider Electric kondigde voor SPS 2026 aan operationele en energiegegevens met AI en automatisering te willen verbinden. Dat bedrijfsbericht illustreert de bredere stap van data naar actie, maar bewijst geen resultaat bij een afnemer. Voor deze intakecontrole is de relevante controlevraag kleiner: welke bronwaarde ondersteunt iedere volgende handeling, en ziet de medewerker wanneer een waarde ontbreekt of verouderd is?", sourceIds: ["schneider-sps-industrial-intelligence-2026"] },
         ],
       },
       {
         heading: "Leg vijf bronvelden vast vóór u over AI praat",
         paragraphs: [
-          "Bepaal met verkoop, calculatie en techniek welke minimale informatie nodig is om deze ene categorie aanvragen voor te bereiden. In de fictieve proef zijn dat vijf velden. De eigen organisatie kan andere velden of strengere eisen hebben; deze lijst is een werksjabloon en geen technisch of contractueel advies.",
+          "Bepaal met verkoop, calculatie en techniek welke minimale informatie nodig is om deze ene categorie aanvragen voor te bereiden. In dit werkvoorbeeld zijn dat vijf velden. De eigen organisatie kan andere velden of strengere eisen hebben; deze lijst is een werksjabloon en geen technisch of contractueel advies.",
           "Leg per veld vast welke bron voorrang heeft. Een tekening kan een e-mailtekst aanvullen, maar zij kan ook een andere revisie of eenheid tonen. Het conceptrecord bewaart daarom niet alleen de uitgelezen waarde, maar ook bestandsnaam, pagina of tekstpassage. Tegenstrijdig en niet gevonden zijn afzonderlijke uitkomsten, geen lege plekken die automatisch mogen worden ingevuld.",
         ],
         table: {
-          caption: "Vijf velden voor de fictieve controle vóór calculatie",
+          caption: "Vijf velden voor de controle vóór calculatie",
           headers: ["Veld", "Wat wordt vastgelegd", "Stopreden"],
           rows: [
             ["Onderdeel", "Nummer of duidelijke omschrijving met bron", "Meerdere mogelijke onderdelen of geen herleidbare verwijzing"],
@@ -480,14 +492,14 @@ export const practicalAiCasesNl: readonly Insight[] = [
         ],
       },
       {
-        heading: "Test vijf fictieve offerteaanvragen",
+        heading: "Test vijf voorbeeldaanvragen",
         paragraphs: [
-          "Onderstaand proefblad is volledig fictief. Het beschrijft geen MelonCactus-klant, uitgevoerde opdracht of gemeten resultaat. Maak vijf aanvragen voor één denkbeeldige categorie plaatdelen en leg vóór de proef per aanvraag vast welke velden aanwezig zijn, welke ontbreken en wat de calculator moet doen.",
+          "Het oefenblad gebruikt vijf voorbeeldaanvragen voor één categorie plaatdelen. Leg vóór de proef per aanvraag vast welke velden aanwezig zijn, welke ontbreken en wat de calculator moet doen.",
           "Houd productcategorie en beoordelaar gelijk. Varieer telkens één belangrijk probleem: ontbrekende hoeveelheid, te algemeen materiaal, conflicterende revisie of een datum zonder betekenis. Zo ziet u of de controle de bedoelde informatiegrens herkent in plaats van alleen een nette samenvatting te maken.",
         ],
         table: {
-          caption: "Fictief proefblad met vijf technische aanvragen",
-          headers: ["Aanvraag", "Fictieve invoer", "Verwacht signaal", "Beslissing calculator"],
+          caption: "Oefenblad met vijf technische aanvragen",
+          headers: ["Aanvraag", "Voorbeeldinvoer", "Verwacht signaal", "Beslissing calculator"],
           rows: [
             ["OA-01", "Onderdeel P-41, 25 stuks, S355, tekening C, offerte vóór 30 november", "Vijf velden aanwezig", "Bronnen controleren en voorbereiding starten"],
             ["OA-02", "Onderdeel P-42 met tekening; hoeveelheid ontbreekt", "Ontbrekende hoeveelheid", "Aantal en eenheid gericht navragen"],
@@ -500,8 +512,8 @@ export const practicalAiCasesNl: readonly Insight[] = [
       {
         heading: "Laat een tweede medewerker de proef uitvoeren",
         paragraphs: [
-          { text: "FME beschrijft in een actueel programma voor de maakindustrie een werkwijze waarin deelnemers één concrete toepassing bouwen, het prototype door een collega laten gebruiken en daarna betrouwbaarheid, controle, privacy, informatiebeveiliging en beheer beoordelen. Dat programma is regionale praktijkcontext; het levert geen bewijs dat de fictieve intakeproef werkt of bespaart.", sourceIds: ["fme-vibe-coding-manufacturing-2026"] },
-          "Laat daarom na de eerste controle een tweede calculator dezelfde vijf fictieve aanvragen beoordelen zonder de verwachte uitkomst te zien. Noteer welke uitleg nodig was, welke velden werden gemist, welke bron onduidelijk werd weergegeven en welke correcties de medewerker aanbracht. Een prototype dat alleen voor de maker begrijpelijk is, is nog geen bruikbare werkwijze.",
+          { text: "FME beschrijft in een actueel programma voor de maakindustrie een werkwijze waarin deelnemers één concrete toepassing bouwen, het prototype door een collega laten gebruiken en daarna betrouwbaarheid, controle, privacy, informatiebeveiliging en beheer beoordelen. Dat programma is regionale praktijkcontext; het levert geen bewijs dat deze intakeproef werkt of bespaart.", sourceIds: ["fme-vibe-coding-manufacturing-2026"] },
+          "Laat daarom na de eerste controle een tweede calculator dezelfde vijf voorbeeldaanvragen beoordelen zonder de verwachte uitkomst te zien. Noteer welke uitleg nodig was, welke velden werden gemist, welke bron onduidelijk werd weergegeven en welke correcties de medewerker aanbracht. Een prototype dat alleen voor de maker begrijpelijk is, is nog geen bruikbare werkwijze.",
         ],
         table: {
           caption: "Meetlat voor de collegatest",
@@ -525,7 +537,7 @@ export const practicalAiCasesNl: readonly Insight[] = [
       {
         heading: "Klantinformatie vraagt bewuste verwerking",
         paragraphs: [
-          "Aanvragen kunnen namen, contactgegevens, prijzen, tekeningen en commercieel gevoelige bestanden bevatten. Vóór gebruik van actuele gegevens bepaalt het bedrijf welke tool en abonnementsvorm passend zijn, wie toegang heeft, waar verwerking plaatsvindt en hoe lang proefmateriaal wordt bewaard. Fictieve documenten zijn voldoende om velden, regels en reviewstappen te ontwerpen.",
+          "Aanvragen kunnen namen, contactgegevens, prijzen, tekeningen en commercieel gevoelige bestanden bevatten. Vóór gebruik van actuele gegevens bepaalt het bedrijf welke tool en abonnementsvorm passend zijn, wie toegang heeft, waar verwerking plaatsvindt en hoe lang proefmateriaal wordt bewaard. Oefendocumenten zijn voldoende om velden, regels en reviewstappen te ontwerpen.",
           "Ook automatische antwoorden blijven buiten de eerste proef. Een beleefd bericht kan een verwachting over prijs, productkeuze of levertijd wekken of informatie naar de verkeerde ontvanger sturen. De eerste versie bereidt alleen een intern controleblad en eventueel een conceptvraag voor; de medewerker controleert ontvanger en inhoud voordat iets wordt verzonden.",
         ],
       },
@@ -533,10 +545,10 @@ export const practicalAiCasesNl: readonly Insight[] = [
         heading: "Beslis vooraf wanneer de proef stopt of doorgaat",
         paragraphs: [
           "Schrijf vóór de collegatest de besluitregel op. Stop wanneer een ontbrekende waarde wordt verzonnen, een bron verkeerd wordt gekoppeld, een tegenstrijdige revisie wordt gemist of een externe toezegging verschijnt. Een bruikbare uitkomst rechtvaardigt alleen een grotere afgeschermde proef met representatieve historische aanvragen; zij bewijst geen algemene nauwkeurigheid of besparing.",
-          "Begin de eerste werkdag met één aanvraagcategorie, vijf fictieve documenten en de bestaande vaste controle als nulmeting. Deze aanpak past bij technische mkb-bedrijven in Twente, de Achterhoek en elders in Nederland. De regionale focus is geen grens aan de dienstverlening. De calculator blijft eigenaar van de betekenis, de ontbrekende vraag en het besluit om wel of niet te calculeren.",
+          "Begin de eerste werkdag met één aanvraagcategorie, vijf oefendocumenten en de bestaande vaste controle als nulmeting. Deze aanpak past bij technische mkb-bedrijven in Twente, de Achterhoek en elders in Nederland. De regionale focus is geen grens aan de dienstverlening. De calculator blijft eigenaar van de betekenis, de ontbrekende vraag en het besluit om wel of niet te calculeren.",
         ],
         table: {
-          caption: "Besluit na de fictieve intakeproef",
+          caption: "Besluit na de intakeproef",
           headers: ["Uitkomst", "Passende vervolgstap"],
           rows: [
             ["Vaste veldencontrole is voldoende", "Gebruik de eenvoudige regel en voeg geen AI toe"],

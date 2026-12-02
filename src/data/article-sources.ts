@@ -526,8 +526,8 @@ export const articleSources = {
     datePrecision: "day",
     accessed: "2026-11-23",
     note: {
-      en: "Schneider Electric company announcement distributed by GlobeNewswire. It supports attribution of the announced SPS demonstrations and product claims; it is not independent evidence of customer results or suitability for the fictional intake trial.",
-      nl: "Bedrijfsbericht van Schneider Electric, verspreid via GlobeNewswire. Het ondersteunt de toeschrijving van de aangekondigde SPS-demonstraties en productclaims; het is geen onafhankelijk bewijs van klantresultaten of geschiktheid voor de fictieve intakeproef.",
+      en: "Schneider Electric company announcement distributed by GlobeNewswire. It supports attribution of the announced SPS demonstrations and product claims; it is not independent evidence of customer results or suitability for the proposed intake trial.",
+      nl: "Bedrijfsbericht van Schneider Electric, verspreid via GlobeNewswire. Het ondersteunt de toeschrijving van de aangekondigde SPS-demonstraties en productclaims; het is geen onafhankelijk bewijs van klantresultaten of geschiktheid voor de voorgestelde intakeproef.",
     },
   },
   fmeVibeCodingManufacturing2026: {
@@ -537,8 +537,8 @@ export const articleSources = {
     url: "https://www.fme.nl/agenda/vibe-coding-de-maakindustrie-van-idee-naar-werkende-applicatie",
     accessed: "2026-11-23",
     note: {
-      en: "Official FME programme for a manufacturing workshop series in the eastern Netherlands. It describes a prototype, colleague testing and review of reliability, control and governance; it does not report measured results for the fictional case.",
-      nl: "Officieel FME-programma voor een workshopreeks in de maakindustrie in Oost-Nederland. Het beschrijft een prototype, testen door een collega en beoordeling van betrouwbaarheid, controle en beheer; het rapporteert geen gemeten resultaat voor de fictieve case.",
+      en: "Official FME programme for a manufacturing workshop series in the eastern Netherlands. It describes a prototype, colleague testing and review of reliability, control and governance; it does not report measured results for this example application.",
+      nl: "Officieel FME-programma voor een workshopreeks in de maakindustrie in Oost-Nederland. Het beschrijft een prototype, testen door een collega en beoordeling van betrouwbaarheid, controle en beheer; het rapporteert geen gemeten resultaat voor deze voorbeeldtoepassing.",
     },
   },
   industrialAiBlueprint2026: {
@@ -579,8 +579,8 @@ export const articleSources = {
     datePrecision: "day",
     accessed: "2026-11-23",
     note: {
-      en: "Official voluntary NIST profile describing generative-AI risks including confabulation, information integrity and human over-reliance. It is cross-sector guidance, not certification or validation of the fictional trial.",
-      nl: "Officieel vrijwillig NIST-profiel over risico's van generatieve AI, waaronder confabulatie, informatie-integriteit en overmatig menselijk vertrouwen. Het is sectoroverstijgende richtlijn, geen certificering of validatie van de fictieve proef.",
+      en: "Official voluntary NIST profile describing generative-AI risks including confabulation, information integrity and human over-reliance. It is cross-sector guidance, not certification or validation of the proposed trial.",
+      nl: "Officieel vrijwillig NIST-profiel over risico's van generatieve AI, waaronder confabulatie, informatie-integriteit en overmatig menselijk vertrouwen. Het is sectoroverstijgende richtlijn, geen certificering of validatie van de voorgestelde proef.",
     },
   },
 } satisfies Record<string, ArticleSource>;

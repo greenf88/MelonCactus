@@ -9,7 +9,7 @@ const workOrderRevisionVisual: ArticleVisual = {
   mobileHeight: 1100,
   src: "/article-visuals/werkbon-tekeningrevisie-proef-nl.svg",
   mobileSrc: "/article-visuals/werkbon-tekeningrevisie-proef-nl-mobile.svg",
-  alt: "Besliskader voor vijf fictieve werkbonnen: een vaste regel vergelijkt tekeningnummer, revisie en vrijgavestatus; AI helpt alleen bij scan- of tekstextractie en werkvoorbereiding beslist.",
+  alt: "Besliskader voor vijf voorbeeldwerkbonnen: een vaste regel vergelijkt tekeningnummer, revisie en vrijgavestatus; AI helpt alleen bij scan- of tekstextractie en werkvoorbereiding beslist.",
   title: "Vijf werkbonnen, drie bronvelden, één menselijke vrijgave",
   caption: "Vergelijk eerst tekeningnummer, revisie en vrijgavestatus met vaste regels. Gebruik AI alleen voor het uitlezen van ongestructureerde invoer en behandel twijfel als een reden om te stoppen en te controleren.",
   explanationLabel: "Uitleg van de werkbon- en revisiecontrole in tekst",
@@ -24,9 +24,11 @@ const workOrderRevisionVisual: ArticleVisual = {
 export const workOrderRevisionInsightNl: Insight = {
   slug: "werkbon-tekeningrevisie-controleren-voor-productie",
   title: "Werkbon en tekeningrevisie controleren vóór productie",
-  description: "Test een vaste revisiecontrole met vijf fictieve werkbonnen en gebruik AI alleen voor scan- of tekstextractie onder menselijke vrijgave.",
+  description: "Test een vaste revisiecontrole met vijf voorbeeldwerkbonnen en gebruik AI alleen voor scan- of tekstextractie onder menselijke vrijgave.",
   date: "2026-11-18",
   displayDate: "18 november 2026",
+  modifiedDate: "2026-12-02",
+  displayModifiedDate: "2 december 2026",
   kind: "practical-ai-guide",
   visual: workOrderRevisionVisual,
   sources: [articleSources.nistProductDataIdentifiers],
@@ -71,14 +73,14 @@ export const workOrderRevisionInsightNl: Insight = {
       ],
     },
     {
-      heading: "Test vijf fictieve werkbonnen",
+      heading: "Test vijf voorbeeldwerkbonnen",
       paragraphs: [
-        "Onderstaand proefblad is volledig fictief. Het beschrijft geen klant, uitgevoerde opdracht of gemeten resultaat. Gebruik vijf documenten met één vooraf bekende afwijking per document. Houd product, route en beoordelaar gelijk, zodat u kunt zien welk onderdeel van de controle werkt en waar correctiewerk ontstaat.",
+        "Het oefenblad bevat vijf voorbeeldwerkbonnen met een vooraf vastgelegde verwachte uitkomst per document. Houd product, route en beoordelaar gelijk, zodat u kunt zien welk onderdeel van de controle werkt en waar correctiewerk ontstaat.",
         "Laat de werkvoorbereider vóór de test de verwachte uitkomst vastleggen zonder de systeemuitvoer te zien. Voer daarna dezelfde documenten door de controle. Bij een scan beoordeelt u eerst de extractie en vervolgens de regel. De werkvoorbereider vergelijkt beide stappen met de bron en noteert welke vervolgactie werkelijk nodig is.",
       ],
       table: {
-        caption: "Fictief proefblad met vijf werkbonnen",
-        headers: ["Document", "Fictieve invoer", "Verwacht signaal", "Beslissing werkvoorbereiding"],
+        caption: "Oefenblad met vijf werkbonnen",
+        headers: ["Document", "Voorbeeldinvoer", "Verwacht signaal", "Beslissing werkvoorbereiding"],
         rows: [
           ["WB-01", "Tekening 4711, revisie C, vrijgegeven", "Overeenkomst", "Bron controleren en volgens normale procedure doorzetten"],
           ["WB-02", "Tekening 4711, revisie B; bron staat op C", "Afwijkende revisie", "Stoppen en juiste revisie laten bevestigen"],
@@ -134,7 +136,7 @@ export const workOrderRevisionInsightNl: Insight = {
     {
       heading: "Maak de eerste werkdag concreet",
       paragraphs: [
-        "Laat werkvoorbereiding, documentbeheer en kwaliteit samen één bestaande productroute kiezen. Schrijf op welke bron voor tekeningnummer, revisie en vrijgavestatus leidend is. Maak daarna de vijf fictieve documenten, leg de verwachte uitkomst vast en bouw eerst de vaste vergelijking. Voeg pas een extractiestap toe voor het document dat werkelijk ongestructureerde invoer bevat.",
+        "Laat werkvoorbereiding, documentbeheer en kwaliteit samen één bestaande productroute kiezen. Schrijf op welke bron voor tekeningnummer, revisie en vrijgavestatus leidend is. Maak daarna de vijf oefendocumenten, leg de verwachte uitkomst vast en bouw eerst de vaste vergelijking. Voeg pas een extractiestap toe voor het document dat werkelijk ongestructureerde invoer bevat.",
         "Deze aanpak past bij technische mkb-bedrijven in Twente, de Achterhoek en elders in Nederland die een kleine AI-proef willen toetsen zonder meteen productieprocessen te automatiseren. De regio is een praktische focus, geen grens aan de dienstverlening. De beslisregel blijft overal gelijk: geen betrouwbare bronwaarde, geen automatische doorgang; de bevoegde medewerker beslist.",
       ],
     },

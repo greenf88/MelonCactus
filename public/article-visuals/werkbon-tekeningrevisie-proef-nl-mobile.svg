@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-labelledby="title desc">
   <title id="title">Vijf werkbonnen vóór productie</title>
-  <desc id="desc">Mobiel overzicht van vijf fictieve werkbonnen en hun verwachte controlesignaal, gevolgd door menselijke vrijgave door werkvoorbereiding.</desc>
+  <desc id="desc">Mobiel overzicht van vijf voorbeeldwerkbonnen en hun verwachte controlesignaal, gevolgd door menselijke vrijgave door werkvoorbereiding.</desc>
   <rect width="760" height="1100" rx="34" fill="#F7F6EE"/>
   <text x="44" y="62" fill="#173D2D" font-family="Arial, sans-serif" font-size="29" font-weight="700">Vijf werkbonnen vóór productie</text>
   <text x="44" y="98" fill="#4C5852" font-family="Arial, sans-serif" font-size="18">Drie bronvelden, één menselijke vrijgave.</text>
