@@ -45,6 +45,7 @@ export const standaloneArticlePaths = [
   "/insights/metal-am-supplier-whole-batch-evidence",
   "/insights/laser-cutting-supplier-independence-check",
   "/nl/artikelen/werkbon-tekeningrevisie-controleren-voor-productie",
+  "/nl/artikelen/ai-meetrapport-controleren-waarden-eenheden",
   "/nl/artikelen/ai-lasnaadinspectie-test-bestaande-fotos",
   "/nl/artikelen/ai-productieplanning-maakindustrie-orderfamilie",
   "/nl/artikelen/marktanalyse-maakindustrie-meerdere-indicatoren",
