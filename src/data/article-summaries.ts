@@ -19,6 +19,7 @@ const summaries: Record<Locale, Record<string, string>> = {
     "asml-capacity-plans-reading-manufacturing-forecasts": "This article reads ASML's capacity outlook as a forecast with assumptions rather than a completed result. Public figures can clarify intended manufacturing scale and timing. They do not prove that a future production or delivery target has already been achieved.",
   },
   nl: {
+    "ai-meetrapport-controleren-waarden-eenheden": "Toets AI bij meetrapporten op het behoud van kenmerk-ID, oorspronkelijke waarde, eenheid, bronlocatie en documentversie. Vergelijk handmatige en AI-ondersteunde voorbereiding met dezelfde fictieve bronregels. Houd ontbrekende gegevens en versieconflicten open en laat een bevoegde medewerker de overdracht beoordelen.",
     "werkbon-tekeningrevisie-controleren-voor-productie": "Controleer tekeningnummer, revisie en vrijgavestatus eerst met een vaste regel. Gebruik AI alleen om velden uit scans of vrije tekst voor te stellen en houd bron en onzekerheid zichtbaar. Een fictieve proef met vijf werkbonnen meet gemiste verschillen, onterechte meldingen en correctiewerk; werkvoorbereiding beslist over iedere vervolgactie.",
     "ai-lasnaadinspectie-test-bestaande-fotos": "Test AI voor lasnaadfoto's op één afgebakend lasnaadtype met vaste beeldcriteria, vooraf vastgelegde vaklabels en een afgescheiden testset. Tel gemiste zichtbare afwijkingen, onterechte meldingen, onbruikbare foto's en herbeoordelingstijd. Een bevoegde vakbeoordelaar houdt de kwaliteitsvrijgave en bepaalt wanneer aanvullende meting nodig is.",
     "ai-productieplanning-maakindustrie-orderfamilie": "Test één orderfamilie met dezelfde historische orders, beschikbare informatie en meetlat voor de huidige regel en een AI-voorstel. Vergelijk niet alleen late orders en wachttijd, maar ook handmatige correcties en technisch onuitvoerbare voorstellen. Een planner houdt de vrijgave en beslist op vooraf gekozen criteria of een beperkte vervolgproef verantwoord is.",
@@ -63,6 +64,7 @@ const seoDescriptions: Record<Locale, Record<string, string>> = {
     "asml-capacity-plans-reading-manufacturing-forecasts": "ASML's EUV and DUV capacity plans are forecasts, not delivered output. Learn to distinguish capability, orders, deliveries and scenarios.",
   },
   nl: {
+    "ai-meetrapport-controleren-waarden-eenheden": "Test AI bij meetrapporten met vijf fictieve bronregels. Controleer waarden, eenheden, versies en correctiewerk onder menselijke beoordeling.",
     "werkbon-tekeningrevisie-controleren-voor-productie": "Werkbon en tekeningrevisie controleren: test vijf fictieve documenten met vaste regels, begrensde AI-extractie en menselijke vrijgave.",
     "ai-lasnaadinspectie-test-bestaande-fotos": "AI voor lasnaadinspectie testen: gebruik één lasnaadtype, vaste foto's, vaklabels, foutentelling en menselijke kwaliteitsvrijgave.",
     "ai-productieplanning-maakindustrie-orderfamilie": "AI voor productieplanning: vergelijk één orderfamilie eerlijk met historische orders, een nulmeting, duidelijke criteria en menselijke vrijgave.",
@@ -104,6 +106,7 @@ export function articleMetadataTitle(locale: Locale, slug: string, fallback: str
       "battery-factory-from-pilot-to-commercial-scale": "Battery Factory: Pilot to Commercial Scale",
     },
     nl: {
+      "ai-meetrapport-controleren-waarden-eenheden": "AI bij meetrapporten: waarden en eenheden controleren",
       "werkbon-tekeningrevisie-controleren-voor-productie": "Werkbon en tekeningrevisie controleren",
       "herkomst-composietgrondstoffen-leveranciersrisico": "Herkomst van composietgrondstoffen controleren",
       "ai-lasnaadinspectie-test-bestaande-fotos": "AI-lasnaadinspectie: test met bestaande foto's",

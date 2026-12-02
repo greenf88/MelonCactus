@@ -9,6 +9,7 @@ import { compositeSupplyInsightNl } from "@/data/composite-supply-insight";
 import { productionPlanningInsightNl } from "@/data/production-planning-insight";
 import { weldPhotoInspectionInsightNl } from "@/data/weld-photo-inspection-insight";
 import { workOrderRevisionInsightNl } from "@/data/work-order-revision-insight";
+import { measurementReportInsightNl } from "@/data/measurement-report-insight";
 
 const originalInsightsNl: readonly Insight[] = [
   {
@@ -272,6 +273,7 @@ const originalInsightsNl: readonly Insight[] = [
 ];
 
 export const insightsNl: readonly Insight[] = [
+  measurementReportInsightNl,
   compositeSupplyInsightNl,
   workOrderRevisionInsightNl,
   weldPhotoInspectionInsightNl,

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Fictieve meetregel met gekoppelde brongegevens</title>
+  <desc id="desc">M-01 bevat 12,05 mm uit MR-FICT-001, revisie B, p. 1, tabel 1, rij 1. Vaste controles vergelijken waarde, eenheid, bronlocatie en versie. Een medewerker beoordeelt de overdracht. Een ontbrekende waarde of versieconflict blijft open.</desc>
+  <rect width="760" height="1100" fill="#F7F5EE"/>
+  <g font-family="Arial, sans-serif">
+    <text x="40" y="52" fill="#173D2D" font-size="28" font-weight="700">FICTIEF MEETRAPPORT</text>
+    <text x="40" y="111" fill="#18201D" font-family="Georgia, serif" font-size="43">De bron blijft bij de waarde</text>
+    <rect x="40" y="152" width="680" height="247" rx="20" fill="#173D2D"/>
+    <text x="68" y="196" fill="#DCE5DC" font-size="28" font-weight="700">BRONREGEL M-01</text>
+    <text x="68" y="260" fill="#FFFFFF" font-size="58">12,05 mm</text>
+    <text x="68" y="317" fill="#FFFFFF" font-size="32">MR-FICT-001 · revisie B</text>
+    <text x="68" y="370" fill="#DCE5DC" font-size="32">p. 1 · tabel 1 · rij 1</text>
+    <path d="M380 399V429" stroke="#8A5A35" stroke-width="5"/>
+    <rect x="40" y="429" width="680" height="200" rx="20" fill="#E8E1D4" stroke="#8A5A35"/>
+    <text x="68" y="473" fill="#704628" font-size="28" font-weight="700">VERGELIJK VELDEN</text>
+    <text x="68" y="532" fill="#18201D" font-size="34">Waarde · eenheid · bronlocatie</text>
+    <text x="68" y="588" fill="#18201D" font-size="34">Kenmerk · documentversie</text>
+    <path d="M380 629V659" stroke="#8A5A35" stroke-width="5"/>
+    <rect x="40" y="659" width="680" height="190" rx="20" fill="#DCE5DC" stroke="#6E8B7A"/>
+    <text x="68" y="703" fill="#173D2D" font-size="28" font-weight="700">MENSELIJKE CONTROLE</text>
+    <text x="68" y="760" fill="#18201D" font-size="34">Beoordeel en herstel met bron</text>
+    <text x="68" y="814" fill="#18201D" font-size="34">Beslis over overdracht</text>
+    <rect x="40" y="887" width="680" height="128" rx="20" fill="#FFFFFF" stroke="#8A5A35"/>
+    <text x="68" y="935" fill="#704628" font-size="29" font-weight="700">WAARDE OF GELDIGE VERSIE OPEN?</text>
+    <text x="68" y="985" fill="#18201D" font-size="31">Vraag de documenteigenaar</text>
+    <text x="40" y="1070" fill="#454C48" font-size="28">Controleproces · prestaties nog te meten</text>
+  </g>
+</svg>
