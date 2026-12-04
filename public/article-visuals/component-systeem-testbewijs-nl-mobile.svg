@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Vier koppelingen tussen testbewijs en levering</title>
+  <desc id="desc">Inkoopvoorbeeld met sensorrapport R-01 en aangeboden telmodule TU-04 C. Vergelijk configuratie, aansluitingen, omstandigheden en afwijkingen met eventuele hertest. Vraag ontbrekende onderbouwing op en laat een bevoegde medewerker de dekking beoordelen.</desc>
+  <rect width="760" height="1100" fill="#F7F5EE"/>
+  <g font-family="Arial, sans-serif">
+    <text x="40" y="44" fill="#59635D" font-size="25" font-weight="700">VOORBEELD • INKOOPDOSSIER</text>
+    <text x="40" y="99" fill="#173D2D" font-size="39" font-weight="700">Past het bewijs bij</text>
+    <text x="40" y="148" fill="#173D2D" font-size="39" font-weight="700">de aangeboden unit?</text>
+    <rect x="40" y="180" width="680" height="95" rx="16" fill="#173D2D"/>
+    <text x="60" y="219" fill="#FFFFFF" font-size="29">R-01: sensor S-10 B</text>
+    <text x="60" y="256" fill="#DCE5DC" font-size="29">Offerte: telmodule TU-04 C</text>
+
+    <rect x="40" y="298" width="680" height="135" rx="16" fill="#FFFFFF"/>
+    <text x="60" y="337" fill="#173D2D" font-size="31" font-weight="700">1 Configuratie</text>
+    <text x="60" y="377" fill="#18201D" font-size="29">Onderdeel → samenstel</text>
+    <text x="60" y="414" fill="#59635D" font-size="28">Vraag om de koppeling tussen versies.</text>
+
+    <rect x="40" y="450" width="680" height="135" rx="16" fill="#FFFFFF"/>
+    <text x="60" y="489" fill="#173D2D" font-size="31" font-weight="700">2 Aansluitingen</text>
+    <text x="60" y="529" fill="#18201D" font-size="29">K-01 → K-02 en software</text>
+    <text x="60" y="566" fill="#59635D" font-size="28">Welke interfaces zijn beoordeeld?</text>
+
+    <rect x="40" y="602" width="680" height="135" rx="16" fill="#FFFFFF"/>
+    <text x="60" y="641" fill="#173D2D" font-size="31" font-weight="700">3 Omstandigheden</text>
+    <text x="60" y="681" fill="#18201D" font-size="29">Laboratorium → productielijn</text>
+    <text x="60" y="718" fill="#59635D" font-size="28">Laat relevante verschillen beoordelen.</text>
+
+    <rect x="40" y="754" width="680" height="135" rx="16" fill="#FFFFFF"/>
+    <text x="60" y="793" fill="#173D2D" font-size="31" font-weight="700">4 Vervolgonderzoek</text>
+    <text x="60" y="833" fill="#18201D" font-size="29">Afwijking, correctie, eventuele hertest</text>
+    <text x="60" y="870" fill="#59635D" font-size="28">Koppel aan de geldige versie.</text>
+
+    <rect x="40" y="916" width="680" height="144" rx="16" fill="#EAE4D2"/>
+    <text x="60" y="955" fill="#173D2D" font-size="31" font-weight="700">Een open vraag blijft open.</text>
+    <text x="60" y="995" fill="#18201D" font-size="28">Vraag gericht bewijs op.</text>
+    <text x="60" y="1033" fill="#18201D" font-size="28">Een bevoegde medewerker beoordeelt.</text>
+  </g>
+</svg>
