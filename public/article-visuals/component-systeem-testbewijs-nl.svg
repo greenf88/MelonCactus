@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Koppel testbewijs aan de aangeboden levering</title>
+  <desc id="desc">Een inkoopvoorbeeld vergelijkt rapport R-01 over sensor S-10 B met telmodule TU-04 C. Controleer configuratie, aansluitingen, omstandigheden en afwijkingen of hertesten. Een ontbrekende koppeling leidt tot een gerichte uitvraag en beoordeling door de bevoegde medewerker.</desc>
+  <rect width="1200" height="760" rx="28" fill="#F7F5EE"/>
+  <g font-family="Arial, sans-serif">
+    <text x="56" y="53" fill="#59635D" font-size="20" font-weight="700" letter-spacing="1">VOORBEELD • INKOOPDOSSIER</text>
+    <text x="56" y="106" fill="#173D2D" font-size="35" font-weight="700">Past het testbewijs bij de aangeboden unit?</text>
+    <rect x="56" y="144" width="520" height="108" rx="18" fill="#173D2D"/>
+    <text x="80" y="184" fill="#DCE5DC" font-size="22" font-weight="700">GETEST VOLGENS R-01</text>
+    <text x="80" y="224" fill="#FFFFFF" font-size="27">Sensor S-10 • revisie B</text>
+    <rect x="624" y="144" width="520" height="108" rx="18" fill="#E5EDE7"/>
+    <text x="648" y="184" fill="#173D2D" font-size="22" font-weight="700">AANGEBODEN LEVERING</text>
+    <text x="648" y="224" fill="#173D2D" font-size="27">Telmodule TU-04 • revisie C</text>
+    <path d="M582 198h34m-10-10 10 10-10 10" fill="none" stroke="#173D2D" stroke-width="3"/>
+
+    <rect x="56" y="280" width="1088" height="78" rx="13" fill="#FFFFFF"/>
+    <text x="80" y="313" fill="#173D2D" font-size="24" font-weight="700">1 Configuratie</text>
+    <text x="330" y="313" fill="#18201D" font-size="23">Onderdeel → compleet samenstel</text>
+    <text x="330" y="342" fill="#59635D" font-size="22">Vraag welk document de uitvoeringen met elkaar verbindt.</text>
+
+    <rect x="56" y="372" width="1088" height="78" rx="13" fill="#FFFFFF"/>
+    <text x="80" y="405" fill="#173D2D" font-size="24" font-weight="700">2 Aansluitingen</text>
+    <text x="330" y="405" fill="#18201D" font-size="23">Testkabel K-01 → kabelset K-02 en software</text>
+    <text x="330" y="434" fill="#59635D" font-size="22">Laat vastleggen welke interfaces zijn beoordeeld.</text>
+
+    <rect x="56" y="464" width="1088" height="78" rx="13" fill="#FFFFFF"/>
+    <text x="80" y="497" fill="#173D2D" font-size="24" font-weight="700">3 Omstandigheden</text>
+    <text x="330" y="497" fill="#18201D" font-size="23">Laboratorium → beoogde productielijn</text>
+    <text x="330" y="526" fill="#59635D" font-size="22">Laat relevante verschillen en hun onderbouwing beoordelen.</text>
+
+    <rect x="56" y="556" width="1088" height="78" rx="13" fill="#FFFFFF"/>
+    <text x="80" y="589" fill="#173D2D" font-size="24" font-weight="700">4 Vervolgonderzoek</text>
+    <text x="330" y="589" fill="#18201D" font-size="23">Afwijking → correctie → eventuele hertest</text>
+    <text x="330" y="618" fill="#59635D" font-size="22">Koppel ieder oordeel aan de geldige versie.</text>
+
+    <rect x="56" y="660" width="1088" height="62" rx="14" fill="#EAE4D2"/>
+    <text x="80" y="699" fill="#173D2D" font-size="24" font-weight="700">Open vraag → gericht bewijs opvragen → bevoegde medewerker beoordeelt</text>
+  </g>
+</svg>

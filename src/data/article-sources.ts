@@ -13,6 +13,59 @@ export type ArticleSource = {
 const accessed = "2026-10-07";
 
 export const articleSources = {
+  tnoOffshoreSolarLessons2026: {
+    id: "tno-offshore-solar-lessons-2026",
+    organization: "TNO",
+    title: "Pilot op Noordzee levert belangrijke lessen voor doorontwikkeling zonne-energie op zee",
+    url: "https://www.tno.nl/nl/newsroom/2026/12/pilot-noordzee-levert-belangrijke-lessen/",
+    date: "2026-12-02",
+    dateKind: "published",
+    accessed: "2026-12-04",
+    note: {
+      en: "Official account of offshore-solar research and its lessons. The publication date is not the incident date. Its recommendations concern that application and do not validate another supplier's system.",
+      nl: "Officiële toelichting bij onderzoek naar zon op zee. De publicatiedatum is niet de incidentdatum. De aanbevelingen betreffen die toepassing en valideren geen systeem van een andere leverancier.",
+    },
+  },
+  tnoOffshoreSolarQaReport2026: {
+    id: "tno-offshore-solar-qa-report-2026",
+    organization: "TNO",
+    title: "Lessons for Quality Assurance of Offshore Floating Photovoltaics on the North Sea — TNO-2026-19343",
+    url: "https://publications.tno.nl/publication/34647299/GcZcMVNP/TNO-2026-19343.pdf",
+    date: "2026-11-01",
+    dateKind: "published",
+    datePrecision: "month",
+    accessed: "2026-12-04",
+    note: {
+      en: "Public report dated November 2026. Sections 3 and 4 discuss component and system quality assurance. The linked report was accessible in text on 4 December. It supplies offshore context, not a general industrial qualification protocol.",
+      nl: "Openbaar rapport met datering november 2026. Hoofdstukken 3 en 4 behandelen kwaliteitsborging van componenten en systemen. Het gekoppelde rapport was op 4 december als tekst toegankelijk. Het biedt offshore-context, geen algemeen industrieel kwalificatieprotocol.",
+    },
+  },
+  nasaProductIntegration: {
+    id: "nasa-product-integration",
+    organization: "NASA",
+    title: "Systems Engineering Handbook — 5.2 Product Integration",
+    url: "https://www.nasa.gov/reference/5-2-product-integration/",
+    date: "2023-07-26",
+    dateKind: "updated",
+    accessed: "2026-12-04",
+    note: {
+      en: "Official handbook chapter on configuration, interfaces and integration. The date is the page's displayed last update. It is a systems-engineering reference in NASA's context, not a Dutch product-approval requirement.",
+      nl: "Officieel handboekhoofdstuk over configuratie, interfaces en integratie. De datum is de zichtbare laatste paginawijziging. Het is een systems-engineeringreferentie in NASA-context, geen Nederlandse productvrijgave-eis.",
+    },
+  },
+  nasaProductVerification: {
+    id: "nasa-product-verification",
+    organization: "NASA",
+    title: "Systems Engineering Handbook — 5.3 Product Verification",
+    url: "https://www.nasa.gov/reference/5-3-product-verification/",
+    date: "2023-09-29",
+    dateKind: "updated",
+    accessed: "2026-12-04",
+    note: {
+      en: "Official handbook chapter describing verification evidence and reporting, including versions, conditions and discrepancies. The displayed page-update date is recorded. It does not certify the worked example or define acceptance criteria for a buyer's machine.",
+      nl: "Officieel handboekhoofdstuk over verificatiebewijs en rapportage, waaronder versies, omstandigheden en afwijkingen. De zichtbare paginawijzigingsdatum is vastgelegd. Het certificeert het werkvoorbeeld niet en bepaalt geen acceptatiecriteria voor de machine van een inkoper.",
+    },
+  },
   euCompositeSafeguardAnnouncement: {
     id: "eu-composites-safeguard-announcement-2026",
     organization: "Europese Commissie, DG Handel en Economische Veiligheid",

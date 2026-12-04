@@ -49,6 +49,7 @@ export const standaloneArticlePaths = [
   "/nl/artikelen/ai-productieplanning-maakindustrie-orderfamilie",
   "/nl/artikelen/marktanalyse-maakindustrie-meerdere-indicatoren",
   "/nl/artikelen/herkomst-composietgrondstoffen-leveranciersrisico",
+  "/nl/artikelen/componenttest-systeemtest-testbewijs-leverancier",
 ] as const;
 
 export const publicRoutePaths: readonly string[] = [
