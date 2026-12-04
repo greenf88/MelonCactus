@@ -66,12 +66,12 @@ export const systemTestEvidenceInsightNl: Insight = {
       ],
       table: {
         caption: "Vergelijkingsblad van het oefendossier",
-        headers: ["Onderwerp", "Wat is vastgelegd?", "Wat blijft open?", "Gerichte vervolgvraag"],
+        headers: ["Onderwerp", "Wat ligt er in het dossier?", "Open vraag aan de leverancier"],
         rows: [
-          ["Sensor en samenstel", "R-01 noemt S-10 B; de offerte noemt TU-04 C", "Relatie tussen het geteste onderdeel en de unit", "Welk document koppelt de sensor aan deze uitvoering?"],
-          ["Kabel en software", "K-01 in het rapport; K-02 en software in de offerte", "Dekking van de aangeboden aansluitingen en verwerking", "Welke interfaces zijn beoordeeld en voor welke versie?"],
-          ["Gebruik", "Het rapport noemt een laboratoriumopstelling", "Vergelijkbaarheid met de verpakkingslijn", "Waar zijn de relevante gebruiksomstandigheden beschreven en beoordeeld?"],
-          ["Vervolg na wijziging", "In het oefendossier staat geen aanvullend wijzigingsdossier", "Eventuele correcties en toepasselijk vervolgonderzoek", "Welk overzicht verbindt wijzigingen, afwijkingen en eventuele hertest?"],
+          ["Sensor en samenstel", "R-01 noemt S-10 B; de offerte noemt TU-04 C", "Welk document koppelt de sensor aan deze uitvoering?"],
+          ["Kabel en software", "K-01 in het rapport; K-02 en software in de offerte", "Welke interfaces zijn beoordeeld en voor welke versie?"],
+          ["Gebruik", "Het rapport noemt een laboratoriumopstelling", "Waar zijn de relevante gebruiksomstandigheden beschreven en beoordeeld?"],
+          ["Vervolg na wijziging", "In het oefendossier staat geen aanvullend wijzigingsdossier", "Welk overzicht verbindt wijzigingen, afwijkingen en eventuele hertest?"],
         ],
       },
     },
