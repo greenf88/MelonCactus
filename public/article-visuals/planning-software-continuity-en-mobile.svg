@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="1100" viewBox="0 0 760 1100" role="img" aria-labelledby="title desc">
+  <title id="title">Planning-software continuity: four evidence checks</title>
+  <desc id="desc">Four stacked cards ask which installation is covered, who supports it, which interfaces have been checked and who approves the decision. Renewal and change approval remain separate.</desc>
+  <rect width="760" height="1100" rx="24" fill="#F7F5EE"/>
+  <g font-family="Arial, sans-serif" fill="#173D2D">
+    <text x="42" y="52" font-size="25" letter-spacing="1">SUPPLIER RESEARCH · CONTINUITY</text>
+    <text x="42" y="108" font-size="40" font-weight="700">Evidence for our installation</text>
+    <rect x="40" y="146" width="680" height="202" rx="16" fill="#E5EDE7"/>
+    <text x="68" y="190" font-size="29" font-weight="700">01 · INSTALLATION</text>
+    <text x="68" y="236" font-size="36" font-weight="700">Build + licence + scope</text>
+    <text x="68" y="282" font-size="32">Which exact arrangement</text>
+    <text x="68" y="323" font-size="32">does the decision cover?</text>
+    <rect x="40" y="366" width="680" height="202" rx="16" fill="#EAE4D2"/>
+    <text x="68" y="410" font-size="29" font-weight="700">02 · SUPPORT</text>
+    <text x="68" y="456" font-size="36" font-weight="700">Contract + named owner</text>
+    <text x="68" y="502" font-size="32">Who takes responsibility</text>
+    <text x="68" y="543" font-size="32">for each support question?</text>
+    <rect x="40" y="586" width="680" height="202" rx="16" fill="#EAE4D2"/>
+    <text x="68" y="630" font-size="29" font-weight="700">03 · INTERFACES</text>
+    <text x="68" y="676" font-size="36" font-weight="700">ERP input + MES feedback</text>
+    <text x="68" y="722" font-size="32">Which events and revisions</text>
+    <text x="68" y="763" font-size="32">have actually been checked?</text>
+    <rect x="40" y="806" width="680" height="202" rx="16" fill="#173D2D"/>
+    <g fill="#F7F5EE">
+      <text x="68" y="850" font-size="29" font-weight="700">04 · DECISION</text>
+      <text x="68" y="896" font-size="35" font-weight="700">Renewal ≠ change approval</text>
+      <text x="68" y="942" font-size="32">Record scope, open points</text>
+      <text x="68" y="983" font-size="32">and the decision-maker.</text>
+    </g>
+    <text x="42" y="1052" font-size="28">The announcement starts the enquiry.</text>
+  </g>
+</svg>

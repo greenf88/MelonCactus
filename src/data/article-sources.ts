@@ -418,6 +418,41 @@ export const articleSources = {
       nl: "Officieel portaaloverzicht over de kerngegevens die Europese handelsregisters beschikbaar stellen en verschillen tussen nationale diensten. Registerinformatie ondersteunt identiteitscontrole, maar bewijst geen operationele service- of onderdelenafspraken.",
     },
   },
+  yokogawaFlexscheAcquisition2026: {
+    id: "yokogawa-flexsche-acquisition-2026",
+    organization: "Yokogawa Electric Corporation",
+    title: "Yokogawa Acquires FLEXSCHE, a Developer and Provider of Production Schedulers",
+    url: "https://www.yokogawa.com/uk/news/press-releases/2026/2026-12-03/",
+    date: "2026-12-03",
+    dateKind: "published",
+    accessed: "2026-12-09",
+    note: {
+      en: "Official company announcement, dated 3 December. It states the acquisition and intended support continuity and phased integration work. It does not confirm any individual contract or installation's compatibility; it is not an independent performance assessment.",
+      nl: "Officiële bedrijfsaankondiging van 3 december over de overname, beoogde continuïteit van ondersteuning en gefaseerde integratie. Geen bevestiging van een individueel contract, compatibiliteit van een installatie of onafhankelijke prestatiemeting.",
+    },
+  },
+  flexscheMaintenance: {
+    id: "flexsche-annual-maintenance",
+    organization: "FLEXSCHE Corporation",
+    title: "Annual Maintenance",
+    url: "https://en.flexsche.com/support/maintenance/",
+    accessed: "2026-12-09",
+    note: {
+      en: "Public supplier description of maintenance services. No clear publication date is displayed. Actual entitlement, partner responsibilities and custom-interface coverage require confirmation for the buyer's arrangement. No prices or performance claims from this page are adopted.",
+      nl: "Openbare leveranciersbeschrijving van onderhoudsdiensten zonder duidelijke publicatiedatum. Aanspraken, partnerverantwoordelijkheid en dekking van maatwerkkoppelingen moeten voor de eigen overeenkomst worden bevestigd. Prijzen en prestatieclaims zijn niet overgenomen.",
+    },
+  },
+  flexscheVersionPolicy: {
+    id: "flexsche-version-upgrade-policy",
+    organization: "FLEXSCHE Corporation",
+    title: "FLEXSCHE Version Upgrade Policy",
+    url: "https://en.flexsche.com/support/maintenance/vup.html",
+    accessed: "2026-12-09",
+    note: {
+      en: "Public version policy with no clear publication date. It calls for operational verification during upgrades; its example version history is illustrative. It does not establish support status or integration-test results for any particular installation.",
+      nl: "Openbaar versiebeleid zonder duidelijke publicatiedatum. Het vraagt om operationele controle bij upgrades; de voorbeeldreeks van versies is illustratief. Geen vaststelling van ondersteuning of integratietestresultaten voor een specifieke installatie.",
+    },
+  },
   zeissTalosInspection2026: {
     id: "zeiss-talos-inspection-2026",
     organization: "ZEISS Research & Quality Solutions",

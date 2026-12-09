@@ -44,6 +44,7 @@ export const routePairs = [
 export const standaloneArticlePaths = [
   "/insights/metal-am-supplier-whole-batch-evidence",
   "/insights/laser-cutting-supplier-independence-check",
+  "/insights/planning-software-acquisition-support-interfaces",
   "/nl/artikelen/werkbon-tekeningrevisie-controleren-voor-productie",
   "/nl/artikelen/ai-lasnaadinspectie-test-bestaande-fotos",
   "/nl/artikelen/ai-productieplanning-maakindustrie-orderfamilie",
