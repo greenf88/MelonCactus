@@ -42,6 +42,6 @@ Hosted-preview deployment identity, viewport observations and screenshots are re
 
 ## Release boundary
 
-Independent branch from `origin/main` at `088c654d105b20c4ca5403889ad137f7ac3752db`. PRs #37, #38, #39 and #40 were still open drafts at this review and were not imported, merged or published. Shared registries may need normal reconciliation when other branches merge.
+Independent branch from `origin/main` at `088c654d105b20c4ca5403889ad137f7ac3752db`. PRs #37, #38, #39 and #40 were still open drafts at this review and were not imported, merged or published. Individual `git merge-tree` trial merges with #38, #39 and #40 were clean. The #37 trial found one content conflict in `src/data/seo-topics.ts`: both branches add a link to the same single-line supplier-research list. When combining these releases, preserve both new article links and every existing link. There is no content dependency on those unmerged articles; the actual branch remains clean against current main.
 
 The draft publication date is 9 December; check it against the actual first release date during release review. Existing content review and separate merge/publication authorization still apply. No production deployment, IndexNow submission/configuration, Analytics setting change or WORK article handoff is performed for a review-only article. No measured popularity, ranking benefit or customer result is claimed.
