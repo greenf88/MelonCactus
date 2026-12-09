@@ -1,5 +1,6 @@
 import { industrialInsights } from "@/data/industrial-insights";
 import { articleSources, type ArticleSource } from "@/data/article-sources";
+import { planningSoftwareContinuityInsightEn } from "@/data/planning-software-continuity-insight";
 import { articleVisuals, type ArticleVisual } from "@/data/article-visuals";
 import { decisionLoopInsightEn } from "@/data/decision-loop-insights";
 import { practicalAiCasesEn } from "@/data/practical-ai-cases";
@@ -289,6 +290,7 @@ const originalInsights: readonly Insight[] = [
 export const insights: readonly Insight[] = [
   metalAmBatchSupplierInsightEn,
   supplierIndependenceInsightEn,
+  planningSoftwareContinuityInsightEn,
   ...practicalAiCasesEn,
   decisionLoopInsightEn,
   ...industrialInsights.filter((insight) => insight.locale === "en"),
